@@ -21338,5 +21338,40 @@
       "survival-guide"
     ],
     "isCollection": false
+  },
+  {
+    "id": "reading-readaware",
+    "name": "ReadAware",
+    "url": "https://readaware.app/",
+    "githubUrl": "https://github.com/ahpxex/read-aware",
+    "category": "reading",
+    "subcategory": "电子书阅读",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "description": "AGPL-3.0 免费的电子书阅读器，支持 EPUB/MOBI/AZW3/FB2/PDF/TXT/HTML/CBZ/CBR，离线可读，带标注、插件系统与端到端加密同步，可用官方中继或自备 WebDAV。",
+    "descriptionEn": "AGPL-3.0 e-book reader for EPUB, MOBI, AZW3, FB2, PDF, TXT, HTML, CBZ and CBR; offline reading, annotations, plugin system and end-to-end encrypted sync via official relay or self-hosted WebDAV.",
+    "warningText": "官方中继免费账号仅 50 MB，扩容需付费并含内置 AI；自带 API Key 可免 AI 订阅但服务商费用另计，AI 会把上下文发给模型服务商；iOS 仅 TestFlight 公测；Windows 未签名；加密口令遗忘无法恢复。",
+    "warningTextEn": "Official relay free tier only 50 MB, paid plans add storage and built‑in AI; custom API key avoids AI subscription but provider fees apply, AI sends context to model vendor; iOS only via TestFlight; Windows unsigned; lost encryption passphrase cannot be recovered.",
+    "tags": [
+      "电子书阅读",
+      "多格式",
+      "端到端加密",
+      "插件"
+    ],
+    "tagsEn": [
+      "ebook-reader",
+      "multi-format",
+      "e2e-encryption",
+      "plugins"
+    ],
+    "isCollection": false
   }
 ]

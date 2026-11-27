@@ -4029,5 +4029,38 @@
     "isCollection": false,
     "githubUrl": null,
     "platforms": []
+  },
+  {
+    "id": "storage-skykeep",
+    "name": "Skykeep",
+    "url": "https://github.com/YashwanthKamireddi/Skykeep",
+    "githubUrl": "https://github.com/YashwanthKamireddi/Skykeep",
+    "category": "storage",
+    "subcategory": "iCloud 客户端",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "win",
+      "linux",
+      "android"
+    ],
+    "description": "GPL-3.0 免费的 iCloud 客户端，Rust+Tauri 构建，Windows、Linux、Android 可用备忘录、提醒、日历、通讯录、云盘与照片，本地 SQLite 离线缓存。",
+    "descriptionEn": "GPL-3.0 iCloud client for Windows, Linux and Android built with Rust and Tauri, providing notes, reminders, calendar, contacts, iCloud Drive and photos, with local SQLite offline cache and no custom server.",
+    "warningText": "非苹果官方客户端，走 icloud.com 网页接口，苹果改动可能导致需重新登录；开启高级数据保护者须先在网页端允许访问；Android 需 10 以上 64 位 ARM。",
+    "warningTextEn": "Not an official Apple client; uses icloud.com web APIs, so Apple changes may require re‑login; Advanced Data Protection users must first enable web access; Android requires 10+ on 64‑bit ARM.",
+    "tags": [
+      "iCloud 客户端",
+      "跨平台",
+      "离线缓存",
+      "Rust"
+    ],
+    "tagsEn": [
+      "icloud-client",
+      "cross-platform",
+      "offline-cache",
+      "rust"
+    ],
+    "isCollection": false
   }
 ]

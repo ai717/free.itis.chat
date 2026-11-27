@@ -26600,5 +26600,74 @@
       "ios",
       "android"
     ]
+  },
+  {
+    "id": "mobile-nectarlink",
+    "name": "NectarLink",
+    "url": "https://github.com/thtbee/nectarlink",
+    "githubUrl": "https://github.com/thtbee/nectarlink",
+    "category": "mobile",
+    "subcategory": "安卓电脑互联",
+    "safeguardStatus": "warning",
+    "featured": true,
+    "isStarred": true,
+    "platforms": [
+      "win",
+      "linux",
+      "android"
+    ],
+    "description": "GPL-3.0-or-later 免费的安卓与 Windows/Linux 互联工具，支持通知、消息、通话、剪贴板、文件、照片、投屏、手机应用开窗与摄像头，本地直连 QUIC+TLS1.3 端到端加密，无账号无云。",
+    "descriptionEn": "GPL-3.0-or-later Android-to-Windows/Linux link tool handling notifications, messages, calls, clipboard, files, photos, screen mirroring, app windows and camera, local direct QUIC+TLS1.3 E2EE, no account or cloud.",
+    "warningText": "Windows 安装包未签名，SmartScreen 需手动允许；部分地区 Play Protect 拦截 APK；Linux 密钥仅靠文件权限保护；默认开启匿名每日计数可关闭；高级功能需开启无线调试；macOS 仅预览版且摄像头不支持。",
+    "warningTextEn": "Windows installer unsigned, SmartScreen requires manual allow; Play Protect may block APK in some regions; Linux keys protected only by file permissions; anonymous daily counting enabled by default, can be disabled; advanced features need wireless debugging; macOS preview only, camera not supported.",
+    "tags": [
+      "手机互联",
+      "跨平台",
+      "端到端加密",
+      "无账号"
+    ],
+    "tagsEn": [
+      "phone-link",
+      "cross-platform",
+      "e2e-encryption",
+      "no-account"
+    ],
+    "isCollection": false
+  },
+  {
+    "id": "mobile-twindesk",
+    "name": "TwinDesk",
+    "url": "https://twin-desk.vercel.app",
+    "githubUrl": "https://github.com/InukaAsith/TwinDesk",
+    "category": "mobile",
+    "subcategory": "跨设备互联",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "description": "GPL-3.0 免费的跨设备工具，将 Mac、Windows、Linux、Android 与 iPhone 连成一张桌面，共享鼠标键盘、屏幕、文件、剪贴板、通知、摄像头、通话与短信，无账号无云，端到端加密。",
+    "descriptionEn": "GPL-3.0 cross-device tool that connects Mac, Windows, Linux, Android and iPhone into one desk, sharing mouse/keyboard, screen, files, clipboard, notifications, camera, calls and SMS; no account, no cloud, end-to-end encrypted.",
+    "warningText": "未做付费代码签名，macOS/Windows 首次打开会被拦截需手动放行，Windows 11 开启 Smart App Control 可能无放行按钮；iPhone 原生应用需用自己的 Apple ID 经 AltStore 等签名，网页版免安装；Android 完整版需通知、短信、无障碍权限，手动安装可能被 Play Protect 或受限设置拦住。",
+    "warningTextEn": "No paid code signing; macOS/Windows first launch blocked, manual allow needed, Windows 11 Smart App Control may hide allow button; iPhone native app requires personal Apple ID signing via AltStore etc., web version needs no install; Android full version needs notification, SMS, accessibility permissions, manual install may be blocked by Play Protect or restricted settings.",
+    "tags": [
+      "多设备协同",
+      "共享鼠标键盘",
+      "端到端加密",
+      "无账号"
+    ],
+    "tagsEn": [
+      "multi-device",
+      "shared-input",
+      "e2e-encryption",
+      "no-account"
+    ],
+    "isCollection": false
   }
 ]

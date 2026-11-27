@@ -9769,5 +9769,36 @@
       "docker",
       "web"
     ]
+  },
+  {
+    "id": "system-tools-roomy",
+    "name": "Roomy",
+    "url": "https://roomy.krezio.xyz",
+    "githubUrl": "https://github.com/krezio/roomy",
+    "category": "system-tools",
+    "subcategory": "磁盘清理",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "win"
+    ],
+    "description": "MIT 免费的 Windows 磁盘清理工具，离线扫描更新残留、应用/浏览器缓存、临时文件、GPU 着色器缓存、旧安装包及久未玩 Steam 游戏，大白话解释每项并提供空间地图。",
+    "descriptionEn": "MIT-licensed Windows disk cleanup utility that offline scans update leftovers, app/browser caches, temp files, GPU shader caches, old installers and rarely-played Steam games, explains each item in plain language and provides a space map.",
+    "warningText": "仅支持 Windows 10 2004 以上或 Windows 11；默认清理为永久删除，设置可让 Downloads 走回收站；系统类目需管理员权限，不给权限会跳过；后台检查默认关闭且永不自动删除。",
+    "warningTextEn": "Only Windows 10 2004+ or Windows 11; default cleanup permanently deletes, settings can send Downloads to Recycle Bin; system categories need admin rights, skipped if not granted; background checks off by default and never auto‑delete.",
+    "tags": [
+      "磁盘清理",
+      "Windows",
+      "空间地图",
+      "无广告"
+    ],
+    "tagsEn": [
+      "disk-cleanup",
+      "windows",
+      "space-map",
+      "ad-free"
+    ],
+    "isCollection": false
   }
 ]

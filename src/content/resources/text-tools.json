@@ -12975,5 +12975,38 @@
     "platforms": [
       "web"
     ]
+  },
+  {
+    "id": "text-tools-quiet-md",
+    "name": "Quiet.md",
+    "url": "https://quiet.md/",
+    "githubUrl": "https://github.com/s1dashu/quiet-md",
+    "category": "text-tools",
+    "subcategory": "本地笔记",
+    "safeguardStatus": "warning",
+    "featured": true,
+    "isStarred": true,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "description": "MIT 免费的 Rust+GPUI 本地笔记，直接使用真实文件夹与 Markdown 文件，支持白板，可导入 Obsidian、Logseq、Typora 等笔记并导出 PDF。",
+    "descriptionEn": "MIT-licensed local note app built with Rust and GPUI; works on real folders and Markdown files, supports whiteboards, imports from Obsidian, Logseq, Typora and more, and exports Markdown and PDF.",
+    "warningText": "仍处于 beta 且变动快；默认开启匿名每日用量统计，可在设置关闭；Linux 仅提供实验性 AppImage 且需 glibc≥2.35；无内置云同步，需自行用 iCloud 或 Git 同步。",
+    "warningTextEn": "Still in beta with rapid changes; anonymous daily usage counting enabled by default, can be disabled in settings; Linux only experimental AppImage requiring glibc≥2.35; no built‑in cloud sync, must use iCloud or Git yourself.",
+    "tags": [
+      "本地笔记",
+      "Markdown",
+      "白板",
+      "跨平台"
+    ],
+    "tagsEn": [
+      "local-notes",
+      "markdown",
+      "whiteboard",
+      "cross-platform"
+    ],
+    "isCollection": false
   }
 ]

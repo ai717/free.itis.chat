@@ -130,5 +130,40 @@
       "web",
       "docker"
     ]
+  },
+  {
+    "id": "other-opentodo",
+    "name": "OpenTodo",
+    "url": "https://open-todo.app/",
+    "githubUrl": "https://github.com/OpenTodoApp/OpenTodo",
+    "category": "other",
+    "subcategory": "自托管任务管理",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "web",
+      "docker",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "description": "AGPL-3.0 免费的自托管任务管理，Go+SQLite 单容器或单二进制部署，支持离线同步、看板、重复任务、CalDAV、API、CLI、Passkeys、双因子、SSO 及可选端到端加密。",
+    "descriptionEn": "AGPL-3.0 self-hosted, local-first task manager deployed as a single container or binary (Go + SQLite), with offline sync, boards, recurring tasks, CalDAV, API, CLI, passkeys, 2FA, SSO and optional E2EE.",
+    "warningText": "AGPL‑3.0 免费且无付费层，但无自有云，需自备服务器、树莓派或 VPS，或加入他人实例；PikaPods 托管从 2 美元/月起；公网部署须立即完成初始化或设置 OPENTODO_SETUP_CODE；iPhone 版较新且仍有粗糙之处。",
+    "warningTextEn": "Free under AGPL‑3.0 with no paid tier, but no hosted cloud – you must run your own server, Raspberry Pi, VPS, or join another instance; PikaPods hosting starts at $2/mo; public deployments must finish init immediately or set OPENTODO_SETUP_CODE; iPhone app is new and still rough.",
+    "tags": [
+      "任务管理",
+      "自托管",
+      "离线同步",
+      "CalDAV"
+    ],
+    "tagsEn": [
+      "task-management",
+      "self-hosted",
+      "offline-sync",
+      "caldav"
+    ],
+    "isCollection": false
   }
 ]

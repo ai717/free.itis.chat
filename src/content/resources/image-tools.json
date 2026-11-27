@@ -17839,5 +17839,37 @@
       "mac",
       "linux"
     ]
+  },
+  {
+    "id": "image-tools-snow-shot",
+    "name": "Snow Shot",
+    "url": "https://snowshot.top/",
+    "githubUrl": "https://github.com/mg-chao/snow-shot",
+    "category": "image-tools",
+    "subcategory": "截图标注",
+    "safeguardStatus": "warning",
+    "featured": true,
+    "isStarred": true,
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "description": "GPL-3.0-or-later 免费的 C++/Qt+Rust 截图工具，支持 Windows/macOS 区域截图、标注、滚动长截图、贴图、本地 OCR 与二维码识别、视频/GIF 录屏。",
+    "descriptionEn": "GPL-3.0-or-later screenshot utility for Windows and macOS written in C++/Qt with Rust, offering region capture, annotation, scrolling capture, pinning, local OCR and QR recognition, video/GIF recording.",
+    "warningText": "翻译、高级识别、AI 转换和云上传依赖用户自选在线服务，非本地完成；MCP 可选默认关闭；WinGet 包可能含 beta 版；Mini 版缺二维码、表格、Markdown、HTML、LaTeX 和翻译，OCR 模型按需下载。",
+    "warningTextEn": "Translation, advanced recognition, AI conversion and cloud upload rely on user‑chosen online services, not local; MCP optional and off by default; WinGet package may include beta; Mini edition lacks QR, tables, Markdown, HTML, LaTeX and translation, OCR models downloaded on demand.",
+    "tags": [
+      "截图",
+      "OCR",
+      "录屏",
+      "跨平台"
+    ],
+    "tagsEn": [
+      "screenshot",
+      "ocr",
+      "screen-recording",
+      "cross-platform"
+    ],
+    "isCollection": false
   }
 ]

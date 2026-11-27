@@ -8890,5 +8890,38 @@
       "self-hosted"
     ],
     "isCollection": false
+  },
+  {
+    "id": "ai-ecc",
+    "name": "ECC",
+    "url": "https://ecc.tools/",
+    "githubUrl": "https://github.com/affaan-m/ECC",
+    "category": "ai",
+    "subcategory": "编码 Agent 工具包",
+    "safeguardStatus": "warning",
+    "featured": true,
+    "isStarred": true,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "description": "MIT 免费的编码 Agent 工具包，面向 Claude Code、Codex、OpenCode、Cursor 等，提供技能、智能体、钩子、规则、记忆、持续学习与 AgentShield 安全扫描。",
+    "descriptionEn": "MIT-licensed toolkit for coding agents such as Claude Code, Codex, OpenCode and Cursor, offering skills, agents, hooks, rules, memory, continuous learning and AgentShield security scanning.",
+    "warningText": "需 Node.js 18+，Claude Code 插件还需 Git 与 Claude Code 2.1+；Claude Code 路径最完整，Codex 与 Qoder 有原生插件路径，Cursor、OpenCode 等多为能力受限适配；GitHub App Pro 私有仓库覆盖从每席位每月 19 美元起；仅能从官方渠道安装，非官方镜像可能含恶意软件。",
+    "warningTextEn": "Requires Node.js 18+; the Claude Code plugin also needs Git and Claude Code 2.1+. Claude Code is the most complete path, Codex and Qoder have native plugin paths, and Cursor/OpenCode-style tools are capability-limited adapters. GitHub App Pro private-repo coverage starts at $19/seat/mo; install only from official channels, as unofficial mirrors may contain malware.",
+    "tags": [
+      "编码 Agent",
+      "工具包",
+      "安全扫描",
+      "持续学习"
+    ],
+    "tagsEn": [
+      "coding-agent",
+      "toolkit",
+      "security-scan",
+      "continuous-learning"
+    ],
+    "isCollection": false
   }
 ]

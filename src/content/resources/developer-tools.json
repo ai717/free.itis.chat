@@ -26203,5 +26203,69 @@
       "rust"
     ],
     "isCollection": false
+  },
+  {
+    "id": "developer-tools-onlook",
+    "name": "Onlook",
+    "url": "https://onlook.com/",
+    "githubUrl": "https://github.com/onlook-dev/onlook",
+    "category": "developer-tools",
+    "subcategory": "可视化编辑",
+    "safeguardStatus": "warning",
+    "featured": true,
+    "isStarred": true,
+    "platforms": [
+      "mac",
+      "win"
+    ],
+    "description": "Apache-2.0 免费的本地优先可视化编辑器，打开真实 Git 仓库并运行开发服务器，在画布修改界面，可导出 HTML/PNG/JPEG/PDF 并一键创建 PR。",
+    "descriptionEn": "Apache-2.0 local-first visual editor that opens a real Git repo, runs its dev server, lets you edit UI on a canvas, export HTML/PNG/JPEG/PDF and create a PR in one click.",
+    "warningText": "AI 改代码需自备 Claude Code 或 ChatGPT/Codex 计划，官方不提供模型；仅提供 macOS 与 Windows x64 安装包，Linux 无安装包；官方下载版默认开启使用分析，可在设置或环境变量 STUDIO_TELEMETRY=0 关闭。",
+    "warningTextEn": "AI code edits require your own Claude Code or ChatGPT/Codex plan; only macOS and Windows x64 binaries provided, no Linux package; official builds enable telemetry by default, disable in settings or via STUDIO_TELEMETRY=0.",
+    "tags": [
+      "可视化编辑",
+      "Git 集成",
+      "本地优先",
+      "导出"
+    ],
+    "tagsEn": [
+      "visual-editor",
+      "git-integration",
+      "local-first",
+      "export"
+    ],
+    "isCollection": false
+  },
+  {
+    "id": "developer-tools-velxio",
+    "name": "Velxio",
+    "url": "https://velxio.dev",
+    "githubUrl": "https://github.com/davidmonterocrespo24/velxio",
+    "category": "developer-tools",
+    "subcategory": "嵌入式仿真",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "web",
+      "docker"
+    ],
+    "description": "AGPLv3 核心免费的浏览器仿真器，可写 Arduino C++、MicroPython、ESP-IDF 或 Python，编译后仿真 Arduino、ESP32、Pico 等板并用 SPICE 求解电路，可在线或 Docker 自托管。",
+    "descriptionEn": "AGPLv3 browser-based dev-board and circuit simulator; write Arduino C++, MicroPython, ESP-IDF or Python, compile and run Arduino, ESP32, Pico and other boards with SPICE circuit solving, online or self-hosted via Docker.",
+    "warningText": "自托管镜像只内置 Arduino、Raspberry Pi Pico 与 ESP32 家族；STM32、Raspberry Pi Linux 与 UNIHIKER 在线免费版每类只有 3 次 15 分钟试用，付费才解锁；在线版私有项目等部分功能在付费计划；ESP32 等服务器板靠后端 QEMU，自托管时后端在自己服务器。",
+    "warningTextEn": "The self-hosted image only bundles the Arduino, Raspberry Pi Pico and ESP32 families. STM32, Raspberry Pi Linux and UNIHIKER are limited to three 15-minute free online trial sessions per family; paid plans unlock them. Some online features such as private projects are paid. ESP32-class server boards rely on backend QEMU, which runs on your own server when self-hosted.",
+    "tags": [
+      "电路仿真",
+      "开发板",
+      "浏览器",
+      "自托管"
+    ],
+    "tagsEn": [
+      "circuit-simulator",
+      "dev-board",
+      "browser",
+      "self-hosted"
+    ],
+    "isCollection": false
   }
 ]
