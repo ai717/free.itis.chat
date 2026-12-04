@@ -26267,5 +26267,70 @@
       "self-hosted"
     ],
     "isCollection": false
+  },
+  {
+    "id": "developer-tools-draftmux",
+    "name": "Draftmux",
+    "url": "https://draftmux.raine.dev",
+    "githubUrl": "https://github.com/raine/draftmux",
+    "category": "developer-tools",
+    "subcategory": "文本起草编辑",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "description": "MIT 免费的桌面文本起草编辑器，为编码 Agent 写出的 PR 描述、Issue、Slack 更新等文本提供带目标格式实时预览，可起草 GitHub、Slack、富文本与纯文本消息。",
+    "descriptionEn": "MIT-licensed desktop drafting editor that gives PR descriptions, issues, Slack updates and other agent-written text a live preview in the target format, for drafting GitHub, Slack, rich-text and plain-text messages.",
+    "warningText": "MIT 开源无付费层；编辑、预览、复制与 Markdown 格式化可不用 Agent；Agent 起草、选区改写与句子补全需 pi 或 Claude Code 2.1.293+ 并使用自己的登录/模型；Claude Code 草稿不继承 hooks、MCP servers 等设置；macOS 仅 Apple silicon 且需 macOS 11+，Linux 需 glibc 2.35+，Windows 需 x64 Windows 10 1803+ 且 Claude Code 需原生安装器。",
+    "warningTextEn": "MIT free with no paid tier; editing, preview, copy and Markdown formatting work without an agent; agent drafting, selection rewrite and sentence completion need pi or Claude Code 2.1.293+ with your own login/model; Claude Code drafts do not inherit hooks, MCP servers and similar settings; macOS is Apple Silicon only on macOS 11+, Linux needs glibc 2.35+, Windows needs x64 Windows 10 1803+ with the native Claude Code installer.",
+    "tags": [
+      "文本编辑",
+      "实时预览",
+      "编码 Agent",
+      "PR 描述"
+    ],
+    "tagsEn": [
+      "text-editor",
+      "live-preview",
+      "coding-agent",
+      "pr-descriptions"
+    ],
+    "isCollection": false
+  },
+  {
+    "id": "developer-tools-peat",
+    "name": "Peat",
+    "url": "https://peat.zabaca.com",
+    "githubUrl": "https://github.com/Zabaca/peat",
+    "category": "developer-tools",
+    "subcategory": "无服务器 Postgres",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "linux",
+      "docker"
+    ],
+    "description": "Apache-2.0 免费的无服务器 Postgres，Neon 开源分叉跟进 Postgres 18/19，带 Kubernetes operator 一键安装运行，支持缩容到零、写时复制分支、时间点恢复与只读副本。",
+    "descriptionEn": "Apache-2.0 serverless Postgres forked from Neon, tracking Postgres 18/19 with a Kubernetes operator that installs and runs it; supports scale-to-zero, copy-on-write branches, point-in-time recovery and read replicas.",
+    "warningText": "Apache-2.0 开源自托管，无托管付费版；状态为 Alpha，API 为 peat.zabaca.com/v1alpha1，接口可能变化；真实部署需自备 Kubernetes 集群，笔记本快速体验需 Docker、kind、kubectl、Bun 与 psql；与 Neon 或 Databricks 无隶属或背书关系。",
+    "warningTextEn": "Open source under Apache-2.0 and self-hosted, with no hosted paid edition; alpha status with a peat.zabaca.com/v1alpha1 API that may change; real deployments need your own Kubernetes cluster, and the laptop quickstart needs Docker, kind, kubectl, Bun and psql; not affiliated with or endorsed by Neon or Databricks.",
+    "tags": [
+      "Postgres",
+      "无服务器",
+      "Kubernetes",
+      "数据库分支"
+    ],
+    "tagsEn": [
+      "postgres",
+      "serverless",
+      "kubernetes",
+      "database-branching"
+    ],
+    "isCollection": false
   }
 ]

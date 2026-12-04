@@ -9800,5 +9800,107 @@
       "ad-free"
     ],
     "isCollection": false
+  },
+  {
+    "id": "system-tools-warpgate",
+    "name": "Warpgate",
+    "url": "https://warpgate.null.page",
+    "githubUrl": "https://github.com/warp-tech/warpgate",
+    "category": "system-tools",
+    "subcategory": "堡垒机",
+    "safeguardStatus": "warning",
+    "featured": true,
+    "isStarred": true,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ],
+    "description": "Apache-2.0 免费的透明堡垒机/PAM，覆盖 SSH、HTTPS、Kubernetes、MySQL、PostgreSQL、RDP 与 VNC，无需客户端软件，带会话录制与审计，自托管部署。",
+    "descriptionEn": "Apache-2.0 transparent bastion/PAM for SSH, HTTPS, Kubernetes, MySQL, PostgreSQL, RDP and VNC with no client software required, session recording and audit, self-hosted.",
+    "warningText": "Apache-2.0 自托管免费，未见付费墙；须部署在堡垒机/DMZ 主机并自行管理用户与目标分配；会话录制占存储；版本仍为 0.x 线，Windows 支持在 0.31 仅为 preview。",
+    "warningTextEn": "Free self-hosted under Apache-2.0 with no paywall seen; deploy it on a bastion/DMZ host and manage users and target assignments yourself; session recordings consume storage; still on the 0.x line, with Windows support only a preview in 0.31.",
+    "tags": [
+      "堡垒机",
+      "SSH",
+      "会话审计",
+      "自托管"
+    ],
+    "tagsEn": [
+      "bastion",
+      "ssh",
+      "session-audit",
+      "self-hosted"
+    ],
+    "isCollection": false
+  },
+  {
+    "id": "system-tools-nexterm",
+    "name": "Nexterm",
+    "url": "https://nexterm.dev",
+    "githubUrl": "https://github.com/gnmyt/Nexterm",
+    "category": "system-tools",
+    "subcategory": "远程会话管理",
+    "safeguardStatus": "warning",
+    "featured": true,
+    "isStarred": true,
+    "platforms": [
+      "web",
+      "docker",
+      "win",
+      "mac",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "description": "MIT 免费的浏览器远程会话管理工具，统一管理 SSH、VNC 与 RDP 会话，含 SFTP 文件管理、Docker 应用部署与 Proxmox 管理，自托管使用。",
+    "descriptionEn": "MIT-licensed browser-based remote session manager for SSH, VNC and RDP, with SFTP file management, Docker app deployment and Proxmox management, self-hosted.",
+    "warningText": "MIT 自托管免费，Hostinger 一键部署为可选付费托管；当前仍为 BETA 版，1.2.3 的 Trust Store 为破坏性变更；部署须自行设置 ENCRYPTION_KEY；server-only 镜像需另行运行 engine 才能连接服务器；≤1.2.2-BETA 有已公开的越权漏洞，须升级到 1.2.3。",
+    "warningTextEn": "Free self-hosted under MIT; Hostinger one-click deployment is optional paid hosting; still BETA, and the 1.2.3 Trust Store is a breaking change; set ENCRYPTION_KEY yourself when deploying; the server-only image needs a separate engine to connect to servers; versions up to 1.2.2-BETA have a disclosed privilege-escalation flaw, so upgrade to 1.2.3.",
+    "tags": [
+      "远程管理",
+      "SSH",
+      "SFTP",
+      "Proxmox"
+    ],
+    "tagsEn": [
+      "remote-management",
+      "ssh",
+      "sftp",
+      "proxmox"
+    ],
+    "isCollection": false
+  },
+  {
+    "id": "system-tools-rackpad",
+    "name": "Rackpad",
+    "url": "https://rackpad.net",
+    "githubUrl": "https://github.com/Kobii-git/rackpad",
+    "category": "system-tools",
+    "subcategory": "基础设施清单",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "docker",
+      "web"
+    ],
+    "description": "MIT 免费的自托管基础设施清单与运维工作台，管理机架、设备、端口、线缆、IPAM/VLAN、发现与监控，适合家庭实验室与机房资产台账。",
+    "descriptionEn": "MIT-licensed self-hosted infrastructure inventory and operations workbench for racks, devices, ports, cables, IPAM/VLAN, discovery and monitoring, suited to homelabs and lab asset records.",
+    "warningText": "MIT 免费；Docker 为受支持部署方式（linux/amd64、arm64），原生 Proxmox LXC 仍为实验性；升级含数据库迁移，须保留数据库快照与原加密密钥；MCP 库存建议为 opt-in beta，自动化路线图为提议未交付。",
+    "warningTextEn": "Free under MIT; Docker is the supported deployment (linux/amd64 and arm64), while native Proxmox LXC is still experimental; upgrades include database migrations, so keep a database snapshot and the original encryption key; MCP inventory suggestions are opt-in beta and the automation roadmap is a proposal, not delivered.",
+    "tags": [
+      "基础设施清单",
+      "IPAM",
+      "运维",
+      "自托管"
+    ],
+    "tagsEn": [
+      "infrastructure-inventory",
+      "ipam",
+      "ops",
+      "self-hosted"
+    ],
+    "isCollection": false
   }
 ]

@@ -22165,5 +22165,72 @@
       "local-run"
     ],
     "isCollection": false
+  },
+  {
+    "id": "audio-device",
+    "name": "Device",
+    "url": "https://devicedaw.github.io/",
+    "githubUrl": "https://github.com/devicedaw/device",
+    "category": "audio",
+    "subcategory": "数字音频工作站",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "mac",
+      "win",
+      "linux"
+    ],
+    "description": "AGPL-3.0 免费的跨平台数字音频工作站，实时 C++ 引擎加 Rust 界面，可录音、编曲、混音，内置 44 个乐器与效果，支持 AU/VST3/CLAP 插件，无订阅。",
+    "descriptionEn": "AGPL-3.0 cross-platform digital audio workstation with a real-time C++ engine and Rust interface for recording, arranging and mixing, 44 built-in instruments and effects, AU/VST3/CLAP plugin support, no subscription.",
+    "warningText": "AGPL 免费、无付费版无账号；可选 Assistant 功能需自备 Anthropic API Key；项目为 pre-alpha，功能仍有缺失、工程文件格式可能变化，重要作品须自备副本；Linux 音频未在实体声卡上运行过，Windows 仅在一台 PC 内置声卡上验证；Windows 安装包未签名会触发 SmartScreen；暂不接受外部贡献。",
+    "warningTextEn": "Free under AGPL with no paid edition or account; the optional Assistant needs your own Anthropic API key; pre-alpha with missing features and a project format that may change, so keep copies of important work; Linux audio untested on real hardware and Windows verified on only one PC built-in sound card; unsigned Windows installer triggers SmartScreen; external contributions not accepted.",
+    "tags": [
+      "数字音频工作站",
+      "录音混音",
+      "跨平台",
+      "无订阅"
+    ],
+    "tagsEn": [
+      "daw",
+      "recording-mixing",
+      "cross-platform",
+      "no-subscription"
+    ],
+    "isCollection": false
+  },
+  {
+    "id": "audio-stemdeck",
+    "name": "StemDeck",
+    "url": "https://stemdeck.app",
+    "githubUrl": "https://github.com/stemdeckapp/stemdeck",
+    "category": "audio",
+    "subcategory": "音乐分轨练习",
+    "safeguardStatus": "warning",
+    "featured": true,
+    "isStarred": true,
+    "platforms": [
+      "win",
+      "mac",
+      "linux",
+      "docker"
+    ],
+    "description": "AGPL-3.0 免费的本地音乐分轨练习工具，用 Demucs 把歌曲拆成最多六条音轨，在练习室里静音/独奏、变速、变调、循环和跟弹，无账号无订阅。",
+    "descriptionEn": "AGPL-3.0 local music stem practice tool that splits songs into up to six stems with Demucs, then lets you mute/solo, change tempo and pitch, loop and play along in a practice room, no account or subscription.",
+    "warningText": "AGPL-3.0 免费开源，音频不上传；首次启动会下载 FFmpeg、运行时和分离模型；macOS 版未代码签名，需处理隔离标记；Windows 便携版不能放在 Program Files；分离速度取决于硬件，CPU 慢、GPU 快；联网用于链接导入、首次模型下载、更新检查与歌词/歌曲信息查询。",
+    "warningTextEn": "Free and open source under AGPL-3.0, with audio never uploaded; first launch downloads FFmpeg, runtimes and separation models; the macOS build is unsigned and needs quarantine handling; the Windows portable build cannot sit in Program Files; separation speed depends on hardware, slow on CPU and fast on GPU; network is used for link import, first model download, update checks and lyrics/song info lookup.",
+    "tags": [
+      "音乐分轨",
+      "Demucs",
+      "练习",
+      "本地处理"
+    ],
+    "tagsEn": [
+      "stem-separation",
+      "demucs",
+      "practice",
+      "local-processing"
+    ],
+    "isCollection": false
   }
 ]

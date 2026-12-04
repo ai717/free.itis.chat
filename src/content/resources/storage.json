@@ -4062,5 +4062,38 @@
       "rust"
     ],
     "isCollection": false
+  },
+  {
+    "id": "storage-zerobyte",
+    "name": "Zerobyte",
+    "url": "https://zerobyte.app",
+    "githubUrl": "https://github.com/nicotsx/zerobyte",
+    "category": "storage",
+    "subcategory": "自托管备份",
+    "safeguardStatus": "warning",
+    "featured": true,
+    "isStarred": true,
+    "platforms": [
+      "docker",
+      "web",
+      "linux"
+    ],
+    "description": "AGPL-3.0 免费的自托管备份自动化 Web 界面，基于 Restic，支持定时、加密、保留策略与多后端存储，为自托管用户做备份管理。",
+    "descriptionEn": "AGPL-3.0 self-hosted backup automation web UI built on Restic, with scheduling, encryption, retention policies and multi-backend storage for self-hosters.",
+    "warningText": "AGPL-3.0 免费开源，无托管付费版；仍为 0.x，版本间可能有重大变化；挂载 NFS/SMB 等需 Docker 的 SYS_ADMIN 与 /dev/fuse，仅本地文件夹有降权方案；不要直接暴露公网；桌面应用为 alpha 且 Windows 安装包未签名。",
+    "warningTextEn": "Free and open source under AGPL-3.0 with no hosted paid edition; still 0.x, so breaking changes are possible between versions; mounting NFS/SMB needs Docker SYS_ADMIN and /dev/fuse, with a reduced-privilege option only for local folders; do not expose it directly to the public internet; desktop app is alpha and the Windows installer is unsigned.",
+    "tags": [
+      "备份",
+      "Restic",
+      "自托管",
+      "加密"
+    ],
+    "tagsEn": [
+      "backup",
+      "restic",
+      "self-hosted",
+      "encryption"
+    ],
+    "isCollection": false
   }
 ]

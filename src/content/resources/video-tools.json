@@ -9751,5 +9751,40 @@
       "motion-graphics"
     ],
     "isCollection": false
+  },
+  {
+    "id": "video-tools-autoclip",
+    "name": "AutoClip",
+    "url": "https://zhouxiaoka.github.io/autoclip_intro/",
+    "githubUrl": "https://github.com/zhouxiaoka/autoclip",
+    "category": "video-tools",
+    "subcategory": "AI 视频剪辑",
+    "safeguardStatus": "warning",
+    "featured": true,
+    "isStarred": true,
+    "platforms": [
+      "mac",
+      "win",
+      "linux",
+      "docker",
+      "web"
+    ],
+    "description": "MIT 免费的开源 AI 视频剪辑桌面工具，把播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts，本地优先并带 MCP server。",
+    "descriptionEn": "MIT-licensed open-source AI video clipping desktop app that turns podcasts, interviews and lectures into short clips with subtitles, covers and captions for Douyin, Xiaohongshu, TikTok, Reels and YouTube Shorts; local-first with an MCP server.",
+    "warningText": "MIT 免费、零订阅，但云端分析、转写与 AI 封面需自备 API Key 按服务商计价，本地 Ollama/LM Studio + Whisper/SenseVoice 可离线免云 Key；安装包未签名/未公证，macOS 需手动解除隔离、Windows 会触发 SmartScreen；作者单人维护、异步回复，无实时一对一支持。",
+    "warningTextEn": "Free under MIT with no subscription, but cloud analysis, transcription and AI covers need your own API keys billed by the provider; local Ollama/LM Studio + Whisper/SenseVoice works offline without cloud keys; installers are unsigned/unnotarized, so macOS needs quarantine removal and Windows shows SmartScreen; single maintainer with async replies, no real-time support.",
+    "tags": [
+      "视频剪辑",
+      "AI 切片",
+      "本地优先",
+      "字幕"
+    ],
+    "tagsEn": [
+      "video-editing",
+      "ai-clipping",
+      "local-first",
+      "subtitles"
+    ],
+    "isCollection": false
   }
 ]

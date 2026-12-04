@@ -8923,5 +8923,107 @@
       "continuous-learning"
     ],
     "isCollection": false
+  },
+  {
+    "id": "ai-girru",
+    "name": "Girru",
+    "url": "https://girru.dev",
+    "githubUrl": "https://github.com/Dpro-at/Girru",
+    "category": "ai",
+    "subcategory": "AI 桌面助手",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "mac",
+      "win",
+      "linux",
+      "docker"
+    ],
+    "description": "MIT 免费的开源 AI 桌面助手与本地优先 Agent 工作台，可运行本地或远程 LLM，把多个 Agent、模型、工具和项目统一到一个工作区并共享统一记忆，隐私优先。",
+    "descriptionEn": "MIT-licensed open-source AI desktop assistant and local-first agent workspace that runs local or remote LLMs, unifying multiple agents, models, tools and projects with shared memory, privacy-first.",
+    "warningText": "应用本身 MIT 免费，但模型调用须自备订阅或 API 凭据并按服务商计费，或用本地模型自备硬件；部分语音服务需单独凭据或付费；GenVR、机器人、电子/IoT 等功能仍在开发或路线图阶段，可用性随版本变化。",
+    "warningTextEn": "The app itself is free under MIT, but model use needs your own subscription or API credentials billed by the provider, or local models on your own hardware; some voice services need separate credentials or payment; GenVR, robotics and electronics/IoT features are still in development or on the roadmap, so availability varies by version.",
+    "tags": [
+      "AI 助手",
+      "多 Agent",
+      "本地优先",
+      "统一记忆"
+    ],
+    "tagsEn": [
+      "ai-assistant",
+      "multi-agent",
+      "local-first",
+      "shared-memory"
+    ],
+    "isCollection": false
+  },
+  {
+    "id": "ai-cubebot",
+    "name": "Cubebot",
+    "url": "https://cubebot.io",
+    "githubUrl": "https://github.com/vicotrbb/cubebot",
+    "category": "ai",
+    "subcategory": "自托管 Agent 平台",
+    "safeguardStatus": "warning",
+    "featured": false,
+    "isStarred": false,
+    "platforms": [
+      "linux",
+      "mac",
+      "docker",
+      "web"
+    ],
+    "description": "Apache-2.0 免费的自托管持久 Agent 平台，Kubernetes 原生运行时，每个 Agent 有自己的记忆、工作区和沙箱电脑，并通过 Web 控制台协作。",
+    "descriptionEn": "Apache-2.0 self-hosted persistent agent platform on a Kubernetes-native runtime, where each agent has its own memory, workspace and sandbox computer and collaborates through a web console.",
+    "warningText": "Apache-2.0 自托管免费，但模型费用需自行承担（自备 Key、ChatGPT/SuperGrok 登录或接 Ollama/vLLM）；安装需 Linux/macOS 与 Docker Compose 2.23+；编排器通过宿主机 Docker socket 启动 Agent，等同给予宿主机 root，仅可部署在愿意授予该权限的机器；KVM 强隔离需 x86_64 Linux 与 /dev/kvm，container 隔离较弱。",
+    "warningTextEn": "Free self-hosted Apache-2.0, but model costs are yours (bring your own key, ChatGPT/SuperGrok login, or connect Ollama/vLLM); requires Linux/macOS and Docker Compose 2.23+; the orchestrator launches agents via the host Docker socket, effectively root on the host, so only install on machines you trust with that; KVM strong isolation needs x86_64 Linux with /dev/kvm, container isolation is weaker.",
+    "tags": [
+      "Agent 平台",
+      "Kubernetes",
+      "持久记忆",
+      "自托管"
+    ],
+    "tagsEn": [
+      "agent-platform",
+      "kubernetes",
+      "persistent-memory",
+      "self-hosted"
+    ],
+    "isCollection": false
+  },
+  {
+    "id": "ai-nod",
+    "name": "Nod",
+    "url": "https://nod.n8n.io/",
+    "githubUrl": "https://github.com/n8n-io/nod",
+    "category": "ai",
+    "subcategory": "个人 Agent",
+    "safeguardStatus": "warning",
+    "featured": true,
+    "isStarred": true,
+    "platforms": [
+      "win",
+      "mac",
+      "linux",
+      "docker"
+    ],
+    "description": "Apache-2.0 免费的开源个人 Agent，在用户自己的机器上用自带电脑和浏览器处理真实网站与应用里的任务，行动前先征求同意，可选自己使用的模型。",
+    "descriptionEn": "Apache-2.0 open-source personal agent that runs on your own machine with its own computer and browser to handle tasks on real websites and apps, asking before it acts, with the model you choose.",
+    "warningText": "Apache-2.0 免费开源，但模型调用须自备提供商并由其直接收费，或使用 ChatGPT Plus/Pro、AI key；它是 research preview，安全检查是模型判断，可能犯错；应用连接默认经 n8n 托管的连接服务，新用户默认开启 basic usage data 共享，可在设置中关闭；定时任务只在运行 Nod 的电脑开机时执行；macOS 需 14+，Windows 11 与 Linux x64 标为 preview。",
+    "warningTextEn": "Free and open source under Apache-2.0, but model calls need your own provider billed directly by them, or ChatGPT Plus/Pro or an AI key; it is a research preview and safety checks are model judgments that can err; app connections default to an n8n-hosted connection service and new users have basic usage data sharing on by default, switchable in settings; scheduled tasks only run while the machine running Nod is on; macOS needs 14+, Windows 11 and Linux x64 are marked preview.",
+    "tags": [
+      "个人 Agent",
+      "浏览器任务",
+      "n8n",
+      "本地运行"
+    ],
+    "tagsEn": [
+      "personal-agent",
+      "browser-tasks",
+      "n8n",
+      "local-running"
+    ],
+    "isCollection": false
   }
 ]
