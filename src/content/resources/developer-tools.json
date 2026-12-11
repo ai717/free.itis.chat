@@ -26332,5 +26332,246 @@
       "database-branching"
     ],
     "isCollection": false
+  },
+  {
+    "id": "developer-tools-infisical",
+    "name": "Infisical",
+    "url": "https://infisical.com",
+    "githubUrl": "https://github.com/Infisical/infisical",
+    "category": "developer-tools",
+    "subcategory": "密钥管理",
+    "description": "开源密钥、证书与访问管理平台，自托管替代 Vault，自托管的核心版 MIT 免费，企业版功能不开源",
+    "descriptionEn": "Open-source secrets, certs and access management platform, self-hosted Vault alternative; core MIT, enterprise features closed.",
+    "tags": [
+      "密钥管理",
+      "开源",
+      "自托管"
+    ],
+    "tagsEn": [
+      "Secrets Management",
+      "Open Source",
+      "Self-Hosted"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "核心自托管免费，ee/ 目录企业功能不开源，云端版有付费档",
+    "warningTextEn": "Core self-hosted free; enterprise features under ee/ are closed-source; cloud tier is paid.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ]
+  },
+  {
+    "id": "developer-tools-cybedefend",
+    "name": "CybeDefend",
+    "url": "https://cybedefend.com",
+    "githubUrl": "https://github.com/CybeDefend/cybedefend",
+    "category": "developer-tools",
+    "subcategory": "应用安全",
+    "description": "开源版 Snyk 替代品，自托管 Agentic 应用安全平台，一条命令完成安全审计并用漏洞利用验证，AGPL-3.0",
+    "descriptionEn": "Open-source Snyk alternative; self-hosted agentic app security platform; one command audits and validates findings with exploits; AGPL-3.0.",
+    "tags": [
+      "应用安全",
+      "自托管",
+      "开源"
+    ],
+    "tagsEn": [
+      "App Security",
+      "Self-Hosted",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "需 Docker Compose 2.24.4+ 与约 4GB 内存，自带 PostgreSQL 18；AI 扫描依赖你自己的编码 Agent 与模型",
+    "warningTextEn": "Requires Docker Compose 2.24.4+ and ~4 GB RAM, includes PostgreSQL 18; AI scanning uses your own coding agent and model.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker"
+    ]
+  },
+  {
+    "id": "developer-tools-tachyon",
+    "name": "Tachyon",
+    "url": "https://github.com/marselnenaj/tachyon",
+    "githubUrl": "https://github.com/marselnenaj/tachyon",
+    "category": "developer-tools",
+    "subcategory": "地理编码",
+    "description": "单二进制全球地理编码器，兼容 Photon API，数据体积仅为 Photon 1/10，MIT 免费",
+    "descriptionEn": "Single-binary global geocoder compatible with Photon API; dataset ~1/10 Photon size; MIT free.",
+    "tags": [
+      "地理编码",
+      "高性能",
+      "开源"
+    ],
+    "tagsEn": [
+      "Geocoding",
+      "High Performance",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "预编译国家分片每周刷新；项目仅 2 天历史，性能数字为作者自测；全量建星球索引峰值需约 31GB 内存",
+    "warningTextEn": "Pre-built country shards refresh weekly; project only 2 days old, perf numbers from author; full planet index peak ~31 GB RAM.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker"
+    ]
+  },
+  {
+    "id": "developer-tools-go-linux",
+    "name": "go-linux",
+    "url": "https://github.com/goccy/go-linux",
+    "githubUrl": "https://github.com/goccy/go-linux",
+    "category": "developer-tools",
+    "subcategory": "内核移植",
+    "description": "将真实 Linux 内核翻译为 Go 运行于 Go 进程，无需守护进程、root、VM 或 cgo，MIT 免费",
+    "descriptionEn": "Translates real Linux kernel into Go running inside a Go process; no daemon, root, VM, or cgo; MIT free.",
+    "tags": [
+      "内核移植",
+      "Go",
+      "开源"
+    ],
+    "tagsEn": [
+      "Kernel Port",
+      "Go",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "极新（仅 4 次提交），成熟度待观察；客机 CPU 为模拟，计算比宿主慢很多倍；镜像必须为 linux/arm64",
+    "warningTextEn": "Very new (only 4 commits), maturity unknown; guest CPU emulated, much slower than host; images must be linux/arm64.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "linux"
+    ]
+  },
+  {
+    "id": "developer-tools-agweb",
+    "name": "Agweb",
+    "url": "https://github.com/paul-nameless/agweb",
+    "githubUrl": "https://github.com/paul-nameless/agweb",
+    "category": "developer-tools",
+    "subcategory": "浏览器",
+    "description": "专给编程助手用的 macOS 浏览器，体积小巧、窗口永不抢焦点，所有标签页集中一处查看，MIT 协议开源免费",
+    "descriptionEn": "macOS browser for coding assistants; window never steals focus; MIT free.",
+    "tags": [
+      "浏览器",
+      "macOS",
+      "开源"
+    ],
+    "tagsEn": [
+      "Browser",
+      "macOS",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "仅支持 macOS 26+，无 Linux/Windows 版；WebKit-only，无 CDP，Playwright 与 Chrome 扩展接不进来",
+    "warningTextEn": "Only macOS 26+, no Linux/Windows; WebKit only, no CDP, cannot attach Playwright or Chrome extensions.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "mac"
+    ]
+  },
+  {
+    "id": "developer-tools-opensre",
+    "name": "OpenSRE",
+    "url": "https://opensre.com",
+    "githubUrl": "https://github.com/Tracer-Cloud/opensre",
+    "category": "developer-tools",
+    "subcategory": "CI 可靠性",
+    "description": "CI 变红时自动查因并推修复 PR 的开源可靠性助手，自托管容器部署、无需厂商托管，Apache-2.0 免费",
+    "descriptionEn": "Open-source reliability assistant that auto-diagnoses CI failures and proposes fix PRs; self-hosted container deploy; Apache-2.0 free.",
+    "tags": [
+      "CI 自动修复",
+      "可靠性",
+      "开源"
+    ],
+    "tagsEn": [
+      "CI Auto-Fix",
+      "Reliability",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "仅需设 LLM_PROVIDER 并自备 API Key，不依赖厂商托管；Public Alpha，API 尚不稳定；托管模型免费额度未披露",
+    "warningTextEn": "Just set LLM_PROVIDER and bring your own API key; no vendor hosting; public alpha, API unstable; hosted model free quota undisclosed.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker"
+    ]
+  },
+  {
+    "id": "developer-tools-graphify",
+    "name": "Graphify",
+    "url": "https://graphify.com",
+    "githubUrl": "https://github.com/Graphify-Labs/graphify",
+    "category": "developer-tools",
+    "subcategory": "知识图谱",
+    "description": "将代码库、文档、PDF 转为可查询知识图谱供编程助手先查图再答，CLI 免费本地解析，Apache-2.0",
+    "descriptionEn": "Turns codebases, docs, PDFs into queryable knowledge graphs for coding assistants; CLI free local parsing; Apache-2.0.",
+    "tags": [
+      "知识图谱",
+      "代码分析",
+      "开源"
+    ],
+    "tagsEn": [
+      "Knowledge Graph",
+      "Code Analysis",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "CLI 免费本地解析无需账号；语义增强需自备模型 Key；托管版 Graphify Cloud 另付费、处早期访问",
+    "warningTextEn": "CLI free local parsing, no account; semantic enrichment needs your model key; hosted Graphify Cloud paid, early access.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
+  },
+  {
+    "id": "developer-tools-bla",
+    "name": "bla",
+    "url": "https://bla.tools",
+    "githubUrl": "https://github.com/qybaihe/bla",
+    "category": "developer-tools",
+    "subcategory": "AI 防护",
+    "description": "为自家发布物加防 AI 逆向护盾的 MCP 与 CLI，毒饵、耗尽、幻觉三层防御，守护代码不被 AI 扒走，MIT 免费",
+    "descriptionEn": "MCP & CLI adding anti-AI reverse-engineering shield to your releases: honeypot, exhaustion, hallucination layers; MIT free.",
+    "tags": [
+      "AI 防护",
+      "发布保护",
+      "开源"
+    ],
+    "tagsEn": [
+      "AI Protection",
+      "Release Protection",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "300 倍至 2800 倍 token 放大等标题数字为作者模型估算、非实测计费；仅防御自家发布物",
+    "warningTextEn": "Claimed 300×–2800× token amplification are author estimates, not measured billing; only protects your own releases.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
   }
 ]

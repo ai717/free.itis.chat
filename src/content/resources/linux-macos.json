@@ -17444,5 +17444,36 @@
       "lightweight"
     ],
     "isCollection": false
+  },
+  {
+    "id": "linux-macos-openlogi",
+    "name": "OpenLogi",
+    "url": "https://openlogi.org",
+    "githubUrl": "https://github.com/AprilNEA/OpenLogi",
+    "category": "linux-macos",
+    "subcategory": "外设配置",
+    "description": "本地优先罗技 Options+ 平替，Rust 编写，按键重映射、DPI、SmartShift 直连 HID++，Apache-2.0 免费",
+    "descriptionEn": "Local-first Logitech Options+ alternative in Rust; key remap, DPI, SmartShift via HID++; Apache-2.0 free.",
+    "tags": [
+      "外设配置",
+      "Rust",
+      "开源"
+    ],
+    "tagsEn": [
+      "Peripheral Config",
+      "Rust",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "仍在积极开发且未稳定（v0.8.15），Windows 为新移植版，不能与 Options+ 同时接管同一接收器，品牌 Logo 不在开源协议内",
+    "warningTextEn": "Still under active development and not stable (v0.8.15); Windows port is new; cannot share receiver with Options+; brand logo not covered by license.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
   }
 ]

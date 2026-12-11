@@ -21373,5 +21373,38 @@
       "plugins"
     ],
     "isCollection": false
+  },
+  {
+    "id": "reading-readany",
+    "name": "ReadAny",
+    "url": "https://codedogqby.github.io/ReadAny/",
+    "githubUrl": "https://github.com/codedogQBY/ReadAny",
+    "category": "reading",
+    "subcategory": "电子书阅读",
+    "description": "本地优先 AI 电子书阅读器：语义搜索、RAG 问书、笔记、TTS、WebDAV 同步，GPL-3.0 免费",
+    "descriptionEn": "Local-first AI e-book reader: semantic search, RAG Q&A, notes, TTS, WebDAV sync; GPL-3.0 free.",
+    "tags": [
+      "电子书",
+      "AI 阅读",
+      "开源"
+    ],
+    "tagsEn": [
+      "E-book",
+      "AI Reading",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "AI 问书需自配模型 Key；官方应用商店版可能收少量费用，自编译免费",
+    "warningTextEn": "AI Q&A needs your own model key; official store build may charge small fee, self-build free.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux",
+      "android",
+      "ios"
+    ]
   }
 ]

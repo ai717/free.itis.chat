@@ -22232,5 +22232,36 @@
       "local-processing"
     ],
     "isCollection": false
+  },
+  {
+    "id": "audio-aurral",
+    "name": "Aurral",
+    "url": "https://aurral.org",
+    "githubUrl": "https://github.com/lklynet/aurral",
+    "category": "audio",
+    "subcategory": "音乐管理",
+    "description": "自托管音乐发现与曲库管理，基于收听历史生成推荐歌单，内置播放、Lidarr/Navidrome/Plex/Jellyfin 联动，MIT 免费",
+    "descriptionEn": "Self-hosted music discovery & library manager generating playlists from history; built-in playback, Lidarr/Navidrome/Plex/Jellyfin integration; MIT free.",
+    "tags": [
+      "音乐管理",
+      "自托管",
+      "开源"
+    ],
+    "tagsEn": [
+      "Music Management",
+      "Self-Hosted",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "可选远程访问 Aurral Connect 5 美元/月（14 天试用），非核心功能；内置下载工具涉及版权灰色地带，仅限个人已购音乐使用",
+    "warningTextEn": "Optional remote access Aurral Connect $5/mo after 14-day trial, not core; built-in download tools touch copyright gray area, only for personally owned music.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ]
   }
 ]

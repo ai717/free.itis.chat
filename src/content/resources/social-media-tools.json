@@ -13369,5 +13369,36 @@
       "win",
       "docker"
     ]
+  },
+  {
+    "id": "social-media-tools-tuimessenger",
+    "name": "tuimessenger",
+    "url": "https://github.com/whyyor/tuimessenger",
+    "githubUrl": "https://github.com/whyyor/tuimessenger",
+    "category": "social-media-tools",
+    "subcategory": "多平台聊天",
+    "description": "终端聚合 WhatsApp、Telegram、Slack、Instagram、Messenger、Signal 六大网络，桥接全本地运行，AGPL-3.0 免费",
+    "descriptionEn": "Terminal client aggregating WhatsApp, Telegram, Slack, Instagram, Messenger, Signal; bridges run locally; AGPL-3.0 free.",
+    "tags": [
+      "多平台聊天",
+      "终端",
+      "开源"
+    ],
+    "tagsEn": [
+      "Multi-platform Chat",
+      "Terminal",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "桥接有被平台封号风险；聊天记录本地不加密，需全盘加密；Telegram 需自备 api_id/hash；Messenger、Signal 默认关闭需手动开启",
+    "warningTextEn": "Bridges risk account bans; local chat logs unencrypted, need full-disk encryption; Telegram requires own api_id/hash; Messenger & Signal disabled by default.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
   }
 ]

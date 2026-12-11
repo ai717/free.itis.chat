@@ -26669,5 +26669,38 @@
       "no-account"
     ],
     "isCollection": false
+  },
+  {
+    "id": "mobile-pinky",
+    "name": "pinky",
+    "url": "https://github.com/DIYgod/pinky",
+    "githubUrl": "https://github.com/DIYgod/pinky",
+    "category": "mobile",
+    "subcategory": "移动自动化",
+    "description": "让 MCP 助手操作真 iPhone 与 Android 手机，危险步骤需人工批准，Apache-2.0 免费无需账号",
+    "descriptionEn": "Enables MCP assistants to control real iPhone and Android devices; risky steps need human approval; Apache-2.0 free, no account.",
+    "tags": [
+      "移动自动化",
+      "MCP",
+      "开源"
+    ],
+    "tagsEn": [
+      "Mobile Automation",
+      "MCP",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "README 自标 pre-alpha，iPhone 低于 iOS 27 需 Xcode 与 WebDriverAgent 且连接未加密；有用户反馈默认发送用量统计；Windows 安装包未签名",
+    "warningTextEn": "Marked pre-alpha; iPhone below iOS 27 requires Xcode + WebDriverAgent with unencrypted link; users report usage stats sent by default; Windows installer unsigned.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux",
+      "android",
+      "ios"
+    ]
   }
 ]

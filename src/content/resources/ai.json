@@ -9025,5 +9025,461 @@
       "local-running"
     ],
     "isCollection": false
+  },
+  {
+    "id": "ai-langbot",
+    "name": "LangBot",
+    "url": "https://space.langbot.app/cloud",
+    "githubUrl": "https://github.com/langbot-app/LangBot",
+    "category": "ai",
+    "subcategory": "聊天机器人平台",
+    "description": "将 AI Agent 接入 Discord、Slack、Telegram 等聊天软件，支持工作流、知识库与插件，Apache-2.0 开源免费自托管",
+    "descriptionEn": "Connect AI agents to chat apps like Discord, Slack, Telegram with workflow, knowledge base, plugins; Apache-2.0 open-source self-hosted.",
+    "tags": [
+      "AI Agent",
+      "聊天机器人",
+      "自托管"
+    ],
+    "tagsEn": [
+      "AI Agent",
+      "Chatbot",
+      "Self-Hosted"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "需自备模型 API Key 或本地 Ollama，不提供免费模型额度；云端服务另收费",
+    "warningTextEn": "You must supply your own model API key or local Ollama; no free model quota included; cloud service is a separate paid offering.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ]
+  },
+  {
+    "id": "ai-hindsight",
+    "name": "hindsight",
+    "url": "https://hindsight.ai/oss",
+    "githubUrl": "https://github.com/hindsightai/hindsight",
+    "category": "ai",
+    "subcategory": "Agent 记忆",
+    "description": "为 AI Agent 提供会学习的持久记忆层，核心记忆功能本地免费可用，MIT 协议开源免费可自托管",
+    "descriptionEn": "Provides a learnable, persistent memory layer for AI agents; MIT licensed, runs locally.",
+    "tags": [
+      "AI 记忆",
+      "开源",
+      "本地运行"
+    ],
+    "tagsEn": [
+      "AI Memory",
+      "Open Source",
+      "Local"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "核心记忆功能免费本地可用，官方另提供托管与云端付费版本",
+    "warningTextEn": "Core memory features free locally; official hosted and cloud versions are paid.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ]
+  },
+  {
+    "id": "ai-openworker",
+    "name": "OpenWorker",
+    "url": "http://openworker.com",
+    "githubUrl": "https://github.com/andrewyng/openworker",
+    "category": "ai",
+    "subcategory": "桌面 AI 助手",
+    "description": "本地优先桌面 AI 助手，能调研、写文档、审代码、排定时任务，附 Agent 框架 SDK，审批制加沙箱隔离，MIT 免费",
+    "descriptionEn": "Local-first desktop AI assistant for research, docs, code review, scheduling; includes SDK; MIT free.",
+    "tags": [
+      "桌面助手",
+      "SDK",
+      "开源"
+    ],
+    "tagsEn": [
+      "Desktop Assistant",
+      "SDK",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "模型需自带 Key 或接本地 Ollama；Windows 版未签名会触发 SmartScreen 警告；仍处于 open beta",
+    "warningTextEn": "Model requires your own key or local Ollama; unsigned Windows build triggers SmartScreen; still in open beta.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
+  },
+  {
+    "id": "ai-omlx",
+    "name": "omlx",
+    "url": "https://omlx.ai",
+    "githubUrl": "https://github.com/jundot/omlx",
+    "category": "ai",
+    "subcategory": "本地推理",
+    "description": "Apple Silicon 专用 LLM 推理服务器，连续批处理加 SSD 缓存，菜单栏管理，Apache-2.0 免费",
+    "descriptionEn": "LLM inference server for Apple Silicon with continuous batching and SSD caching, menu-bar UI; Apache-2.0 free.",
+    "tags": [
+      "LLM 推理",
+      "macOS",
+      "开源"
+    ],
+    "tagsEn": [
+      "LLM Inference",
+      "macOS",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "仅能在 Apple Silicon Mac 运行，不支持 Windows 或 Linux",
+    "warningTextEn": "Runs only on Apple Silicon Macs; no Windows or Linux support.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "mac"
+    ]
+  },
+  {
+    "id": "ai-basalt",
+    "name": "basalt",
+    "url": "https://basalt.jgulfo.com",
+    "githubUrl": "https://github.com/jesdga95/basalt",
+    "category": "ai",
+    "subcategory": "本地推理",
+    "description": "针对 NVIDIA Blackwell 架构优化的开源本地推理引擎，让新卡跑本地大模型更快，MIT 协议完全免费",
+    "descriptionEn": "Local inference engine optimized for NVIDIA Blackwell GPUs; MIT fully free.",
+    "tags": [
+      "推理引擎",
+      "NVIDIA",
+      "开源"
+    ],
+    "tagsEn": [
+      "Inference Engine",
+      "NVIDIA",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "优化仅针对 Blackwell 新卡，老款显卡收益有限",
+    "warningTextEn": "Optimizations target only Blackwell GPUs; older cards see limited benefit.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux"
+    ]
+  },
+  {
+    "id": "ai-minimax-code",
+    "name": "MiniMax Code",
+    "url": "https://code.minimax.cn/about",
+    "githubUrl": "https://github.com/MiniMax-AI/minimax-code",
+    "category": "ai",
+    "subcategory": "编程 Agent",
+    "description": "开源终端编程 Agent，含 TUI、CLI、TS 与 Python SDK、ACP 协议，主打低 token 成本，MIT 免费",
+    "descriptionEn": "Open-source terminal coding agent with TUI, CLI, TS/Python SDKs, ACP protocol; low token cost; MIT free.",
+    "tags": [
+      "编程 Agent",
+      "终端",
+      "开源"
+    ],
+    "tagsEn": [
+      "Coding Agent",
+      "Terminal",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "脚手架免费，但模型需使用 MiniMax 付费 Token Plan 或自带第三方 Key",
+    "warningTextEn": "Scaffold free, but model requires MiniMax paid token plan or third-party API key.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
+  },
+  {
+    "id": "ai-overtchat",
+    "name": "OvertChat",
+    "url": "https://overtchat.com",
+    "githubUrl": "https://github.com/yoloyash/overtchat",
+    "category": "ai",
+    "subcategory": "聊天界面",
+    "description": "自托管 Open WebUI 替代品，集成本地与云端大模型，带语音、搜索、文档聊天，全家各用各的账号，MIT 免费",
+    "descriptionEn": "Self-hosted Open WebUI alternative integrating local/cloud LLMs with voice, search, doc chat; MIT free.",
+    "tags": [
+      "聊天界面",
+      "自托管",
+      "开源"
+    ],
+    "tagsEn": [
+      "Chat UI",
+      "Self-Hosted",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "本地接 Ollama、vLLM 等免费，云端模型需自备 API Key；可选云端远程访问为付费附加服务；版本很新（v0.38.1），升级前建议快照",
+    "warningTextEn": "Local Ollama, vLLM etc. free; cloud models need your own API key; optional cloud remote access is paid add-on; version very new (v0.38.1), snapshot before upgrade.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ]
+  },
+  {
+    "id": "ai-pi-pocket",
+    "name": "Pi Pocket",
+    "url": "https://tannermidd.github.io/pi-pocket/",
+    "githubUrl": "https://github.com/TannerMidd/pi-pocket",
+    "category": "ai",
+    "subcategory": "编程助手",
+    "description": "手机或浏览器里用 Pi 编程助手，自托管、多人会话、断点续跑，手机上也能接着写代码，MIT 协议开源免费",
+    "descriptionEn": "Run Pi coding assistant on phone or browser; self-hosted, multi-session, resume; MIT free.",
+    "tags": [
+      "编程助手",
+      "移动端",
+      "开源"
+    ],
+    "tagsEn": [
+      "Coding Assistant",
+      "Mobile",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "本体免费，但须自备 Pi 助手及模型 API Key，模型费用自理",
+    "warningTextEn": "Core free, but you must supply Pi assistant and model API key; model costs on you.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "web"
+    ]
+  },
+  {
+    "id": "ai-timon",
+    "name": "Timon",
+    "url": "https://timon-ai.com",
+    "githubUrl": "https://github.com/ai-timon/timon",
+    "category": "ai",
+    "subcategory": "团队协作",
+    "description": "将 Claude Code、Codex 等编程助手编成团队工作台，分工、审阅、合入一条龙，AGPL-3.0 免费核心",
+    "descriptionEn": "Turns Claude Code, Codex etc. into a team workspace with division, review, merge; AGPL-3.0 free core.",
+    "tags": [
+      "团队协作",
+      "编程助手",
+      "开源"
+    ],
+    "tagsEn": [
+      "Team Collaboration",
+      "Coding Assistant",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "Free 档含全部核心功能（1 人 1 机）；Pro 仅加多人角色、白标与支持；须自备 CLI 订阅，模型费另计",
+    "warningTextEn": "Free tier includes all core features (1 user 1 machine); Pro adds multi-role, white-label, support; you need own CLI subscription, model costs separate.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
+  },
+  {
+    "id": "ai-pibot",
+    "name": "PiBot",
+    "url": "https://pibot.space",
+    "githubUrl": "https://github.com/w01fb0ss/PiBot",
+    "category": "ai",
+    "subcategory": "多智能体",
+    "description": "本地优先多智能体桌面团队：群聊、电脑操作、浏览器、MCP，危险步骤先审批，Apache-2.0 免费",
+    "descriptionEn": "Local-first multi-agent desktop team: group chat, computer control, browser, MCP; risky steps require approval; Apache-2.0 free.",
+    "tags": [
+      "多智能体",
+      "桌面",
+      "开源"
+    ],
+    "tagsEn": [
+      "Multi-Agent",
+      "Desktop",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "本体免费、无遥测；模型费用自理，可用 Ollama 或自备 Key 本地跑",
+    "warningTextEn": "Core free, no telemetry; model costs on you, can use Ollama or own key locally.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
+  },
+  {
+    "id": "ai-ruflo",
+    "name": "ruflo",
+    "url": "https://cognitum.one/ruPro",
+    "githubUrl": "https://github.com/ruvnet/ruflo",
+    "category": "ai",
+    "subcategory": "智能体框架",
+    "description": "Claude Code 与 Codex 的智能体元框架：多智能体群组、记忆、MCP，原名 Claude Flow，MIT 免费",
+    "descriptionEn": "Meta-framework for Claude Code & Codex: multi-agent groups, memory, MCP; formerly Claude Flow; MIT free.",
+    "tags": [
+      "智能体框架",
+      "多智能体",
+      "开源"
+    ],
+    "tagsEn": [
+      "Agent Framework",
+      "Multi-Agent",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "插件以用户账号权限运行、未沙箱化，安装前须审读；模型费用自理",
+    "warningTextEn": "Plugins run with user privileges, unsandboxed; review before install; model costs on you.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
+  },
+  {
+    "id": "ai-paperclip",
+    "name": "Paperclip",
+    "url": "https://paperclip.ing",
+    "githubUrl": "https://github.com/paperclipai/paperclip",
+    "category": "ai",
+    "subcategory": "AI 编排",
+    "description": "把一群 AI 助手当公司管的开源编排平台：组织架构、任务、预算、审批，MIT 自托管免费、本地部署无需账号",
+    "descriptionEn": "Open-source orchestration platform treating AI assistants as a company: org chart, tasks, budget, approvals; MIT self-hosted free, no account.",
+    "tags": [
+      "AI 编排",
+      "组织管理",
+      "开源"
+    ],
+    "tagsEn": [
+      "AI Orchestration",
+      "Org Management",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "托管 Cloud 仅候补名单；遥测默认开启（匿名，可关）",
+    "warningTextEn": "Hosted Cloud waitlist only; telemetry on by default (anonymous, can disable).",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ]
+  },
+  {
+    "id": "ai-paper-orchestra",
+    "name": "paper-orchestra",
+    "url": "https://yiwen-song.github.io/paper_orchestra/",
+    "githubUrl": "https://github.com/google-research/paper-orchestra",
+    "category": "ai",
+    "subcategory": "论文写作",
+    "description": "Google 多智能体论文写作框架：想法加实验记录直接生成可投稿 LaTeX 全文，Apache-2.0 免费",
+    "descriptionEn": "Google multi-agent paper writing framework: ideas + experiment logs → ready-to-submit LaTeX; Apache-2.0 free.",
+    "tags": [
+      "论文写作",
+      "多智能体",
+      "开源"
+    ],
+    "tagsEn": [
+      "Paper Writing",
+      "Multi-Agent",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "须自备 Gemini 或 OpenAI Key；README 声明非官方 Google 产品；数据集不随仓库提供",
+    "warningTextEn": "Requires your own Gemini or OpenAI key; README notes not an official Google product; datasets not included.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "web"
+    ]
+  },
+  {
+    "id": "ai-inferssd",
+    "name": "InferSSD",
+    "url": "https://wici.ai/wici-infer",
+    "githubUrl": "https://github.com/wici-ai/inferssd",
+    "category": "ai",
+    "subcategory": "大模型推理",
+    "description": "将 700B 以上 MoE 模型专家权重放 SSD 流式推理，让消费级硬件也能跑，Apache-2.0 免费",
+    "descriptionEn": "Streams >700B MoE expert weights from SSD for inference, enabling consumer hardware; Apache-2.0 free.",
+    "tags": [
+      "大模型推理",
+      "SSD 流式",
+      "开源"
+    ],
+    "tagsEn": [
+      "Large Model Inference",
+      "SSD Streaming",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "模型权重须另下载（如 DeepSeek-V4.1-Flash 约 470GB），SSD 频繁读写有寿命损耗；官方提速数字为项目方自测",
+    "warningTextEn": "Model weights must be downloaded separately (e.g., DeepSeek-V4.1-Flash ~470 GB); heavy SSD reads/writes wear drive; speed claims are project-self benchmarks.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "linux"
+    ]
+  },
+  {
+    "id": "ai-openvino",
+    "name": "OpenVINO",
+    "url": "https://docs.openvino.ai",
+    "githubUrl": "https://github.com/openvinotoolkit/openvino",
+    "category": "ai",
+    "subcategory": "推理优化",
+    "description": "Intel 官方 AI 推理优化部署工具包，支持 CPU/GPU/NPU，2018 年至今持续维护，Apache-2.0 免费",
+    "descriptionEn": "Intel official AI inference optimization toolkit supporting CPU/GPU/NPU; maintained since 2018; Apache-2.0 free.",
+    "tags": [
+      "推理优化",
+      "Intel",
+      "开源"
+    ],
+    "tagsEn": [
+      "Inference Optimization",
+      "Intel",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "GPU 与 NPU 路径仅针对 Intel 硬件，NVIDIA 用户收益有限",
+    "warningTextEn": "GPU/NPU paths target Intel hardware only; NVIDIA users see limited benefit.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
   }
 ]

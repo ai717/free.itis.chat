@@ -9902,5 +9902,35 @@
       "self-hosted"
     ],
     "isCollection": false
+  },
+  {
+    "id": "system-tools-registreasy",
+    "name": "Registreasy",
+    "url": "https://hgolabs.com/registreasy/",
+    "githubUrl": "https://github.com/dellarb/registreasy",
+    "category": "system-tools",
+    "subcategory": "镜像仓库",
+    "description": "轻量自托管 Docker 镜像仓库，单容器、两账号（推送/只读），可选公开拉取，AGPL-3.0 免费",
+    "descriptionEn": "Lightweight self-hosted Docker registry; single container, two accounts (push/read-only), optional public pull; AGPL-3.0 free.",
+    "tags": [
+      "镜像仓库",
+      "轻量",
+      "自托管"
+    ],
+    "tagsEn": [
+      "Image Registry",
+      "Lightweight",
+      "Self-Hosted"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "本质是官方 registry+nginx 打包，功能薄，仅两账号无多用户权限；需反代配 HTTPS，否则客户端须设 insecure-registries",
+    "warningTextEn": "Essentially official registry + nginx packaging; minimal features, only two accounts, no RBAC; needs reverse proxy for HTTPS or clients must allow insecure registries.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker"
+    ]
   }
 ]

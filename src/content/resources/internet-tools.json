@@ -18549,5 +18549,36 @@
     "platforms": [
       "web"
     ]
+  },
+  {
+    "id": "internet-tools-matcha",
+    "name": "matcha",
+    "url": "https://matcha.email",
+    "githubUrl": "https://github.com/floatpane/matcha",
+    "category": "internet-tools",
+    "subcategory": "邮件客户端",
+    "description": "终端全功能邮件客户端，支持 IMAP、JMAP、POP3、多账号与 30 多个插件，Go 语言编写，MIT 协议完全免费",
+    "descriptionEn": "Full-featured terminal mail client with IMAP, JMAP, POP3, multi-account, 30+ plugins; MIT completely free.",
+    "tags": [
+      "邮件客户端",
+      "终端",
+      "开源"
+    ],
+    "tagsEn": [
+      "Mail Client",
+      "Terminal",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "纯终端 TUI 界面，不习惯命令行的用户慎入",
+    "warningTextEn": "Pure terminal TUI; not suitable for users uncomfortable with CLI.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
   }
 ]
