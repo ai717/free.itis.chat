@@ -1,6 +1,7 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
 import type { ResourceItem, CategoryMeta } from '../types';
 import { ResourceListItem } from './ResourceListItem';
+import { AdsterraNativeBanner } from './AdsterraAd';
 import { Search, Tag, ShieldCheck, AlertTriangle, ArrowUpDown, Sparkles, Code, ArrowDownAZ, Dices } from 'lucide-react';
 import { useCurrentLang } from '../utils/i18n';
 import { scoreResource } from '../utils/score';
@@ -456,9 +457,18 @@ export const ResourceList: React.FC<ResourceListProps> = ({
       ) : (
         /* Flat Dense List with Progressive Continuous Scroll */
         <div className="space-y-2">
-          {displayedItems.map((item) => (
-            <ResourceListItem key={item.id} item={item} />
-          ))}
+          {displayedItems.map((item, idx) => {
+            const position = idx + 1;
+            const slotIndex = Math.floor(position / 30);
+            const showNativeAd = position % 30 === 0 && slotIndex >= 1 && slotIndex <= 3;
+
+            return (
+              <React.Fragment key={item.id}>
+                <ResourceListItem item={item} />
+                {showNativeAd && <AdsterraNativeBanner slotIndex={slotIndex} />}
+              </React.Fragment>
+            );
+          })}
 
           {/* Continuous Scroll Sentinel & Loading Indicator */}
           {hasMore && (

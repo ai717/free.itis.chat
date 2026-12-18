@@ -2,6 +2,7 @@
 import Header from '../components/Header.astro';
 import { BookmarkNewUserPrompt } from '../components/BookmarkControl';
 import { PlanetFloatingAd } from '../components/PlanetFloatingAd';
+import { ResponsiveBottomBanner } from '../components/AdsterraAd';
 import '../styles/global.css';
 
 interface Props {
@@ -153,6 +154,7 @@ const defaultKeywords =
     {/* Main Content Area */}
     <main class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
       <slot />
+      <ResponsiveBottomBanner client:idle />
     </main>
 
     {/* Footer */}

@@ -2,6 +2,7 @@
 import { CATEGORIES } from '../data/categories';
 import { getAllResources } from '../utils/resources';
 import CategoryIcon from './icons/CategoryIcon.astro';
+import { AdsterraBanner } from './AdsterraAd';
 
 interface Props {
   activeCategory?: string;
@@ -22,24 +23,25 @@ const activeNameEn = activeCategory === 'home' || activeCategory === '' ? 'Featu
 
 {/* Desktop Sidebar (lg and above: fixed left sidebar) */}
 <aside class="hidden lg:block w-64 shrink-0">
-  <div class="sticky top-20 p-4 rounded-2xl bg-white dark:bg-white/[0.02] border border-slate-200 dark:border-white/10 space-y-4">
-    <div class="flex items-center justify-between pb-2 border-b border-slate-200/80 dark:border-white/5">
-      <span class="text-xs font-bold text-slate-700 dark:text-slate-300 tracking-wider uppercase flex items-center gap-1.5">
-        <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-        </svg>
-        <span data-i18n-zh="分类索引" data-i18n-en="Categories">分类索引</span>
-      </span>
-      <span
-        class="text-[11px] font-mono text-cyan-700 dark:text-cyan-400 bg-cyan-50 dark:bg-cyan-500/10 px-2 py-0.5 rounded-full border border-cyan-200 dark:border-cyan-500/20"
-        data-i18n-zh={`共 ${all.length} 条`}
-        data-i18n-en={`${all.length} items`}
-      >
-        共 {all.length} 条
-      </span>
-    </div>
+  <div class="sticky top-20 space-y-4">
+    <div class="p-4 rounded-2xl bg-white dark:bg-white/[0.02] border border-slate-200 dark:border-white/10 space-y-4">
+      <div class="flex items-center justify-between pb-2 border-b border-slate-200/80 dark:border-white/5">
+        <span class="text-xs font-bold text-slate-700 dark:text-slate-300 tracking-wider uppercase flex items-center gap-1.5">
+          <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+          </svg>
+          <span data-i18n-zh="分类索引" data-i18n-en="Categories">分类索引</span>
+        </span>
+        <span
+          class="text-[11px] font-mono text-cyan-700 dark:text-cyan-400 bg-cyan-50 dark:bg-cyan-500/10 px-2 py-0.5 rounded-full border border-cyan-200 dark:border-cyan-500/20"
+          data-i18n-zh={`共 ${all.length} 条`}
+          data-i18n-en={`${all.length} items`}
+        >
+          共 {all.length} 条
+        </span>
+      </div>
 
-    <nav class="space-y-0.5 max-h-[calc(100vh-12rem)] overflow-y-auto no-scrollbar">
+      <nav class="space-y-0.5 max-h-[calc(100vh-28rem)] min-h-[200px] overflow-y-auto no-scrollbar">
       {/* Home link */}
       <a
         href="/"
@@ -100,6 +102,18 @@ const activeNameEn = activeCategory === 'home' || activeCategory === '' ? 'Featu
       <span data-i18n-zh="提示：按" data-i18n-en="Tip: Press">提示：按</span>
       <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-white/5 border border-slate-300 dark:border-white/10 font-mono text-slate-600 dark:text-slate-300">Cmd+K</kbd>
       <span data-i18n-zh="随时唤起全站毫秒级搜索。" data-i18n-en="to search all resources instantly.">随时唤起全站毫秒级搜索。</span>
+    </div>
+    </div>
+
+    {/* Sidebar Bottom 160x300 Banner */}
+    <div class="p-3 rounded-2xl bg-white dark:bg-white/[0.02] border border-slate-200 dark:border-white/10 flex justify-center">
+      <AdsterraBanner
+        client:idle
+        adKey="fa3536e4ed8ff1f2e33c970ab99ed728"
+        width={160}
+        height={300}
+        mediaQuery="(min-width: 1024px)"
+      />
     </div>
   </div>
 </aside>
