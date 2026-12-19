@@ -4095,5 +4095,36 @@
       "encryption"
     ],
     "isCollection": false
+  },
+  {
+    "id": "storage-iosbackup",
+    "name": "iosbackup",
+    "url": "https://github.com/razeencheng/iosbackup",
+    "githubUrl": "https://github.com/razeencheng/iosbackup",
+    "category": "storage",
+    "subcategory": "设备备份",
+    "description": "Docker自建iPhone和iPad备份到NAS或Linux，支持USB和Wi-Fi、定时、加密与通知，AGPL-3.0开源免费",
+    "descriptionEn": "Self-host iPhone and iPad backups to a NAS or Linux box with Docker, supporting USB and Wi-Fi, scheduling, encryption and notifications, AGPL-3.0 licensed.",
+    "tags": [
+      "iPhone备份",
+      "NAS",
+      "Docker"
+    ],
+    "tagsEn": [
+      "iPhone Backup",
+      "NAS",
+      "Docker"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "容器需privileged权限加host网络；整机恢复、本地解包和删除仍为实验功能且默认关闭",
+    "warningTextEn": "The container needs privileged mode and host networking; full restore, local unpacking and deletion are still experimental and off by default.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "docker",
+      "linux",
+      "ios"
+    ]
   }
 ]

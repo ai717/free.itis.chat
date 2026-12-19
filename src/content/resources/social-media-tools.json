@@ -13400,5 +13400,35 @@
       "mac",
       "linux"
     ]
+  },
+  {
+    "id": "social-media-tools-piik",
+    "name": "Piik",
+    "url": "https://piik.tv",
+    "githubUrl": "https://github.com/TNTcraftHIM/Piik",
+    "category": "social-media-tools",
+    "subcategory": "一起看",
+    "description": "自建在线客厅，房间语音、多屏共享、聊天、一起看一起玩全有，朋友用浏览器免账号加入，MIT协议开源免费自托管",
+    "descriptionEn": "A self-hosted online living room with voice rooms, multi-screen sharing, chat, watch-together and play-together; friends join from a browser with no account, MIT licensed.",
+    "tags": [
+      "在线客厅",
+      "自托管",
+      "语音聊天"
+    ],
+    "tagsEn": [
+      "Online Living Room",
+      "Self-Hosted",
+      "Voice Chat"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "浏览器采集、麦克风和远程控制需HTTPS或localhost；自建服务器要自有域名加HTTPS并开放固定媒体UDP端口",
+    "warningTextEn": "Browser capture, microphone and remote control need HTTPS or localhost; self-hosting needs your own domain with HTTPS and fixed media UDP ports open.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "web",
+      "docker"
+    ]
   }
 ]

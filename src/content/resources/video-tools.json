@@ -9786,5 +9786,36 @@
       "subtitles"
     ],
     "isCollection": false
+  },
+  {
+    "id": "video-tools-neonclipping",
+    "name": "NeonClipping",
+    "url": "https://iamajmeena.github.io/neonclipping/",
+    "githubUrl": "https://github.com/iamajmeena/neonclipping",
+    "category": "video-tools",
+    "subcategory": "视频切片",
+    "description": "本地把长视频和直播切成带字幕的9:16竖屏片段，无账号无订阅无上传，AGPL-3.0开源，核心路线完全免费",
+    "descriptionEn": "Locally cut long videos and livestreams into captioned 9:16 vertical clips with no account, subscription or upload, AGPL-3.0 open source.",
+    "tags": [
+      "竖屏切片",
+      "字幕",
+      "本地运行"
+    ],
+    "tagsEn": [
+      "Vertical Clips",
+      "Subtitles",
+      "Local"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "全本地运行吃算力，无字幕时本地Whisper转写在CPU上慢；选高光是启发式加本地小模型，不保证爆款",
+    "warningTextEn": "Runs fully locally and is compute-hungry; local Whisper transcription is slow on CPU, and highlight picking is heuristic plus a small local model with no virality guarantee.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
   }
 ]

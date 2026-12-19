@@ -9296,5 +9296,36 @@
       "markdown"
     ],
     "isCollection": false
+  },
+  {
+    "id": "file-tools-kensaku",
+    "name": "Kensaku",
+    "url": "https://github.com/yjid/kensaku",
+    "githubUrl": "https://github.com/yjid/kensaku",
+    "category": "file-tools",
+    "subcategory": "文件搜索",
+    "description": "本地文件搜索工具，搜文件名、文件内文、截图OCR和语义内容，带MCP只读接口给AI Agent，MIT协议开源免费",
+    "descriptionEn": "A local file search tool covering filenames, file contents, screenshot OCR and semantic search, with a read-only MCP interface for AI agents, MIT licensed.",
+    "tags": [
+      "文件搜索",
+      "OCR",
+      "MCP"
+    ],
+    "tagsEn": [
+      "File Search",
+      "OCR",
+      "MCP"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "索引在本机占磁盘且含提取文本，不要同步到共享文件夹；macOS版未签名未公证，首次打开需手动放行",
+    "warningTextEn": "The local index uses disk space and contains extracted text, so do not sync it to shared folders; the macOS build is unsigned and needs manual approval on first launch.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
   }
 ]

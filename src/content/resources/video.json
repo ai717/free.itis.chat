@@ -24307,5 +24307,70 @@
       "self-hosted"
     ],
     "isCollection": false
+  },
+  {
+    "id": "video-tubehaus",
+    "name": "TubeHaus",
+    "url": "https://github.com/biolend83/tubehaus",
+    "githubUrl": "https://github.com/biolend83/tubehaus",
+    "category": "video",
+    "subcategory": "视频客户端",
+    "description": "私有YouTube客户端，Docker自建网页版加各平台原生应用，官方明说免费且不锁功能，AGPL-3.0开源",
+    "descriptionEn": "A private YouTube client with a Docker self-hosted web app and native apps for major platforms, explicitly free with nothing locked, AGPL-3.0 licensed.",
+    "tags": [
+      "YouTube",
+      "自托管",
+      "视频客户端"
+    ],
+    "tagsEn": [
+      "YouTube",
+      "Self-Hosted",
+      "Video Client"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "需自建Docker服务器或装原生应用；年龄限制、会员和付费视频播不了，YouTube改版可能打断播放",
+    "warningTextEn": "Requires a self-hosted Docker server or native apps; age-restricted, member and paid videos will not play, and YouTube changes can break playback.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "web",
+      "docker",
+      "android",
+      "win",
+      "mac",
+      "linux"
+    ]
+  },
+  {
+    "id": "video-giligili",
+    "name": "GiliGili",
+    "url": "https://github.com/mengdehong/GiliGili",
+    "githubUrl": "https://github.com/mengdehong/GiliGili",
+    "category": "video",
+    "subcategory": "视频客户端",
+    "description": "Rust加GPUI写的第三方哔哩哔哩桌面客户端，支持Windows、macOS和Linux，MIT协议开源免费",
+    "descriptionEn": "A third-party Bilibili desktop client written in Rust with GPUI, supporting Windows, macOS and Linux, MIT licensed.",
+    "tags": [
+      "哔哩哔哩",
+      "桌面客户端",
+      "Rust"
+    ],
+    "tagsEn": [
+      "Bilibili",
+      "Desktop Client",
+      "Rust"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "非官方客户端依赖哔哩哔哩接口，接口变动可能失效；仓库2026年12月才创建，安装包未签名未公证",
+    "warningTextEn": "An unofficial client depending on Bilibili APIs that may break when they change; the repo was created in December 2026 and packages are unsigned and not notarized.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
   }
 ]

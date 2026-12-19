@@ -18580,5 +18580,37 @@
       "mac",
       "linux"
     ]
+  },
+  {
+    "id": "internet-tools-tailremote",
+    "name": "TailRemote",
+    "url": "https://tailremote.com",
+    "githubUrl": "https://github.com/LewisOrton/tailremote",
+    "category": "internet-tools",
+    "subcategory": "远程桌面",
+    "description": "0.5MB原生远程桌面主机，浏览器打开就能看，Tailscale或局域网直连，无厂商云无付费墙，硬件HEVC最高120帧，AGPL-3.0开源免费",
+    "descriptionEn": "A 0.5 MB native remote desktop host viewed in any browser over Tailscale or LAN, with no vendor cloud or paywall, hardware HEVC up to 120fps, AGPL-3.0 open source.",
+    "tags": [
+      "远程桌面",
+      "Tailscale",
+      "开源"
+    ],
+    "tagsEn": [
+      "Remote Desktop",
+      "Tailscale",
+      "Open Source"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "必须有Tailscale或局域网/VPN，不能给陌生人临时远程协助；无HDR和手柄串流，Linux主机仅支持Omarchy",
+    "warningTextEn": "Requires Tailscale or LAN/VPN, so no ad-hoc support for strangers; no HDR or gamepad streaming, and the Linux host only supports Omarchy.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "mac",
+      "win",
+      "linux",
+      "web"
+    ]
   }
 ]

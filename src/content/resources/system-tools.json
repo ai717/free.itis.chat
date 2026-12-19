@@ -9932,5 +9932,95 @@
       "linux",
       "docker"
     ]
+  },
+  {
+    "id": "system-tools-pixelperch",
+    "name": "PixelPerch",
+    "url": "https://github.com/Rover1218/PixelPerch",
+    "githubUrl": "https://github.com/Rover1218/PixelPerch",
+    "category": "system-tools",
+    "subcategory": "桌面美化",
+    "description": "Windows 11灵动岛加玻璃Dock任务栏替代，Rust单文件小巧，GitHub版永久免费，MIT协议开源",
+    "descriptionEn": "A Windows 11 Dynamic Island plus glass Dock taskbar replacement in a small Rust binary; the GitHub build is permanently free, MIT licensed.",
+    "tags": [
+      "灵动岛",
+      "Dock",
+      "Windows"
+    ],
+    "tagsEn": [
+      "Dynamic Island",
+      "Dock",
+      "Windows"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "微软商店版将转付费，同功能；GitHub安装包无付费签名，SmartScreen会警告，需手动放行；仅Win11",
+    "warningTextEn": "The Microsoft Store build is moving to paid with the same features; the GitHub installer is unsigned, triggers SmartScreen and needs manual approval; Windows 11 only.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win"
+    ]
+  },
+  {
+    "id": "system-tools-gatus",
+    "name": "Gatus",
+    "url": "https://gatus.io",
+    "githubUrl": "https://github.com/TwiN/gatus",
+    "category": "system-tools",
+    "subcategory": "状态监控",
+    "description": "自托管服务状态监控加告警，YAML配置，Docker部署，状态页和事件管理都有，Apache-2.0开源免费",
+    "descriptionEn": "Self-hosted service status monitoring and alerting with YAML configuration and Docker deployment, including status pages and incidents, Apache-2.0 licensed.",
+    "tags": [
+      "状态监控",
+      "告警",
+      "自托管"
+    ],
+    "tagsEn": [
+      "Status Monitoring",
+      "Alerting",
+      "Self-Hosted"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "须自备服务器部署；配置全靠手写YAML，没有图形化配置界面",
+    "warningTextEn": "You must provide your own server; all configuration is hand-written YAML with no graphical configuration interface.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ]
+  },
+  {
+    "id": "system-tools-pikvm",
+    "name": "PiKVM",
+    "url": "https://pikvm.org",
+    "githubUrl": "https://github.com/pikvm/pikvm",
+    "category": "system-tools",
+    "subcategory": "IP-KVM",
+    "description": "基于树莓派的IP-KVM，浏览器远程看画面、键鼠、电源控制和虚拟光驱，GPL-3.0开源，软件完全免费",
+    "descriptionEn": "A Raspberry Pi based IP-KVM for remote screen, keyboard, mouse, power control and virtual media in the browser, GPL-3.0 licensed with free software.",
+    "tags": [
+      "KVM",
+      "树莓派",
+      "远程控制"
+    ],
+    "tagsEn": [
+      "KVM",
+      "Raspberry Pi",
+      "Remote Control"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "DIY版须自购树莓派等硬件组装，约30到100美元，也有官方整机可买；软件免费硬件自理",
+    "warningTextEn": "The DIY version needs a Raspberry Pi and parts you buy yourself, about 30 to 100 dollars, though official units exist; software is free, hardware is on you.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "web"
+    ]
   }
 ]

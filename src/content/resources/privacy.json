@@ -8845,5 +8845,154 @@
       "web",
       "docker"
     ]
+  },
+  {
+    "id": "privacy-noir",
+    "name": "NOIR",
+    "url": "https://verlintas.dev/noir/",
+    "githubUrl": "https://github.com/Verlintas/NOIR",
+    "category": "privacy",
+    "subcategory": "隐私审计",
+    "description": "桌面端安卓隐私审计工具，用adb扫应用权限、上报端点和数据流向，给出可回滚处置，不联网不需账号不需root，MIT协议开源免费",
+    "descriptionEn": "A desktop Android privacy auditor that scans app permissions, reporting endpoints and data flows over adb, with reversible actions, MIT licensed.",
+    "tags": [
+      "隐私审计",
+      "安卓",
+      "权限"
+    ],
+    "tagsEn": [
+      "Privacy Audit",
+      "Android",
+      "Permissions"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "需电脑adb连接安卓设备，也有离线APK审计模式；deep深挖需jadx，可由工具自动下载",
+    "warningTextEn": "Needs a computer connected to the Android device over adb, though offline APK auditing exists; deep analysis needs jadx, which the tool can download automatically.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux",
+      "android"
+    ]
+  },
+  {
+    "id": "privacy-jiumi",
+    "name": "Jiumi 揪咪",
+    "url": "https://jiumi.ybblab.com",
+    "githubUrl": "https://github.com/ybblab/Jiumi",
+    "category": "privacy",
+    "subcategory": "行为监测",
+    "description": "揪咪是安卓应用行为监测工具，看权限访问和网络活动，可限制联网、停用并撤销，Apache-2.0开源免费",
+    "descriptionEn": "Jiumi monitors Android app behavior, showing permission access and network activity, with options to restrict networking or disable apps reversibly, Apache-2.0 licensed.",
+    "tags": [
+      "行为监测",
+      "安卓",
+      "隐私"
+    ],
+    "tagsEn": [
+      "Behavior Monitor",
+      "Android",
+      "Privacy"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "仅Android 11以上64位ARM；需无线调试、Shizuku或Root等连接方式，监测耗电，短连接可能漏记",
+    "warningTextEn": "Android 11+ 64-bit ARM only; needs wireless debugging, Shizuku or root to read system signals, monitoring uses battery, and short connections may be missed.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "android"
+    ]
+  },
+  {
+    "id": "privacy-bare-browser",
+    "name": "Bare Browser",
+    "url": "https://barebrowser.org",
+    "githubUrl": "https://github.com/BareBrowser/bare-browser",
+    "category": "privacy",
+    "subcategory": "隐私浏览器",
+    "description": "去Google化Chromium安卓浏览器，预装uBlock Origin去广告，支持桌面扩展，无遥测，BSD-3-Clause开源免费",
+    "descriptionEn": "A de-Googled Chromium Android browser with uBlock Origin preinstalled, desktop extension support and no telemetry, BSD-3-Clause licensed.",
+    "tags": [
+      "浏览器",
+      "去广告",
+      "隐私"
+    ],
+    "tagsEn": [
+      "Browser",
+      "Adblock",
+      "Privacy"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "仅Android 10以上ARM机型，无x86版；没有Safe Browsing，靠uBlock恶意和钓鱼列表，覆盖较弱",
+    "warningTextEn": "Android 10+ ARM only, no x86 build; no Safe Browsing, relying on uBlock malware and phishing lists with weaker coverage.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "android"
+    ]
+  },
+  {
+    "id": "privacy-telltaledns",
+    "name": "TelltaleDNS",
+    "url": "https://paimonsoror.github.io/telltaledns/",
+    "githubUrl": "https://github.com/paimonsoror/telltaledns",
+    "category": "privacy",
+    "subcategory": "DNS拦截",
+    "description": "小型DNS解析加广告拦截服务，每个应答都能解释为什么这样答，支持按设备规则和加密DNS，双许可开源免费",
+    "descriptionEn": "A small DNS resolver with ad blocking that can explain every answer, supporting per-device rules and encrypted DNS, dual-licensed open source.",
+    "tags": [
+      "DNS",
+      "去广告",
+      "自托管"
+    ],
+    "tagsEn": [
+      "DNS",
+      "Adblock",
+      "Self-Hosted"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "还是pre-1.0，配置和API可能变动；需占用53端口，Ubuntu上与systemd-resolved冲突要改配置",
+    "warningTextEn": "Still pre-1.0 so config and APIs may change; needs port 53, which conflicts with systemd-resolved on Ubuntu and requires configuration changes.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker"
+    ]
+  },
+  {
+    "id": "privacy-egron",
+    "name": "Egron",
+    "url": "https://getegron.com",
+    "githubUrl": "https://github.com/Azzurriii/egron",
+    "category": "privacy",
+    "subcategory": "应用防火墙",
+    "description": "macOS应用防火墙加网络监控，Little Snitch开源平替，按应用、域名、IP、端口建规则，本体免费无试用",
+    "descriptionEn": "A macOS app firewall and network monitor, an open-source Little Snitch alternative with rules by app, domain, IP and port; the core is free with no trial.",
+    "tags": [
+      "防火墙",
+      "macOS",
+      "隐私"
+    ],
+    "tagsEn": [
+      "Firewall",
+      "macOS",
+      "Privacy"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "须macOS 15以上并装入Applications过滤器才工作；Pro一次性付费加无限配置等功能，自编译可解锁全部",
+    "warningTextEn": "Requires macOS 15+ installed in Applications for the filter to work; Pro is a one-time payment for unlimited profiles and more, though self-compiling unlocks everything.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "mac"
+    ]
   }
 ]

@@ -9481,5 +9481,67 @@
       "mac",
       "linux"
     ]
+  },
+  {
+    "id": "ai-deskdive",
+    "name": "DeskDive",
+    "url": "https://lymvista.github.io/DeskDive/",
+    "githubUrl": "https://github.com/lymvista/DeskDive",
+    "category": "ai",
+    "subcategory": "桌面AI",
+    "description": "约17MB的Rust桌面感知工具，截屏理解加stdio MCP接口，OpenAI Skydive开源平替，双许可开源免费",
+    "descriptionEn": "A roughly 17 MB Rust desktop perception tool with screenshot understanding and a stdio MCP interface, an open-source OpenAI Skydive alternative, dual licensed.",
+    "tags": [
+      "桌面感知",
+      "MCP",
+      "Rust"
+    ],
+    "tagsEn": [
+      "Desktop Perception",
+      "MCP",
+      "Rust"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "模型要自备，本地Ollama可免费离线，云模型API Key按量付费；Windows版未签名有SmartScreen提示",
+    "warningTextEn": "Bring your own model: local Ollama works free and offline, cloud API keys are pay-as-you-go; the Windows build is unsigned and triggers SmartScreen.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
+  },
+  {
+    "id": "ai-gomodel",
+    "name": "GoModel",
+    "url": "https://gomodel.enterpilot.io/",
+    "githubUrl": "https://github.com/ENTERPILOT/GoModel",
+    "category": "ai",
+    "subcategory": "AI网关",
+    "description": "Go语言写的AI网关，统一OpenAI、Anthropic、Gemini兼容API，含限流、故障转移和成本追踪，MIT协议开源免费",
+    "descriptionEn": "A Go AI gateway unifying OpenAI, Anthropic and Gemini compatible APIs, with rate limiting, failover and cost tracking, MIT licensed.",
+    "tags": [
+      "AI网关",
+      "API",
+      "Go"
+    ],
+    "tagsEn": [
+      "AI Gateway",
+      "API",
+      "Go"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "开源网关免费但模型调用费自付；提示词压缩、智能路由、OIDC单点登录在付费Pro版里",
+    "warningTextEn": "The open-source gateway is free but model usage is billed by providers; prompt compression, smart routing and OIDC SSO are in the paid Pro edition.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ]
   }
 ]

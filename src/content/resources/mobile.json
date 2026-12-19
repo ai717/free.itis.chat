@@ -26702,5 +26702,122 @@
       "android",
       "ios"
     ]
+  },
+  {
+    "id": "mobile-homedroid",
+    "name": "HomeDroid",
+    "url": "https://homedroid.seltiv.com",
+    "githubUrl": "https://github.com/sudiptacmd/homedroid",
+    "category": "mobile",
+    "subcategory": "家庭服务器",
+    "description": "旧安卓手机变家庭服务器，SSH、建站、Jellyfin、Immich、qBittorrent、Home Assistant都能跑，GPL-3.0开源免费",
+    "descriptionEn": "Turn an old Android phone into a home server running SSH, websites, Jellyfin, Immich, qBittorrent and Home Assistant, GPL-3.0 open source.",
+    "tags": [
+      "家庭服务器",
+      "旧手机",
+      "自托管"
+    ],
+    "tagsEn": [
+      "Home Server",
+      "Old Phone",
+      "Self-Hosted"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "需Android 8.0以上且推荐64位机型，性能存储受旧手机限制；省电策略会停服务，发热和电池健康要注意",
+    "warningTextEn": "Needs Android 8.0+ and preferably a 64-bit device; performance and storage are limited by the old phone, power saving may stop services, and heat and battery health need watching.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "android"
+    ]
+  },
+  {
+    "id": "mobile-tellyscope",
+    "name": "TellyScope",
+    "url": "https://github.com/man15h/tellyscope",
+    "githubUrl": "https://github.com/man15h/tellyscope",
+    "category": "mobile",
+    "subcategory": "电视管理",
+    "description": "用手机管理Android TV、Google TV和Fire TV，去臃肿、装应用、换桌面、传文件，免root免电脑，GPL-3.0免费",
+    "descriptionEn": "Manage Android TV, Google TV and Fire TV from your phone: debloat, install apps, change launchers and transfer files, no root or computer needed, GPL-3.0 licensed.",
+    "tags": [
+      "电视盒子",
+      "去臃肿",
+      "安卓"
+    ],
+    "tagsEn": [
+      "TV Box",
+      "Debloat",
+      "Android"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "内置应用只能停用不能卸载，可撤销；Play版与GitHub版功能有差异，Play版不从GitHub下载启动器",
+    "warningTextEn": "Built-in apps can only be disabled, not uninstalled, though it is reversible; the Play build differs from the GitHub build and does not fetch launchers from GitHub.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "android"
+    ]
+  },
+  {
+    "id": "mobile-wrappli",
+    "name": "Wrappli",
+    "url": "https://wzmn.net/projects/wrappli/",
+    "githubUrl": "https://github.com/arikw/wrappli",
+    "category": "mobile",
+    "subcategory": "网站打包",
+    "description": "把任意网站在手机上打包成独立Android应用，各自独立存储与登录，无需电脑服务器账号，GPL开源免费",
+    "descriptionEn": "Package any website into a standalone Android app on your phone, each with isolated storage and login, no computer, server or account needed, GPL licensed.",
+    "tags": [
+      "网站打包",
+      "安卓",
+      "独立应用"
+    ],
+    "tagsEn": [
+      "Website Wrapper",
+      "Android",
+      "Standalone App"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "经Obtainium和GitHub分发不上商店；签名密钥丢失后旧应用无法更新，只能删除重建并丢数据",
+    "warningTextEn": "Distributed via Obtainium and GitHub, not app stores; losing the signing key means old apps can never update and must be deleted and rebuilt, losing data.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "android"
+    ]
+  },
+  {
+    "id": "mobile-sill",
+    "name": "Sill",
+    "url": "https://getsill.app",
+    "githubUrl": "https://github.com/Saffsanity/sill",
+    "category": "mobile",
+    "subcategory": "远程控制",
+    "description": "在iPhone和iPad上查看并操作Mac的单个窗口或整个桌面，无账号无服务器，Apache-2.0开源免费",
+    "descriptionEn": "View and control a single Mac window or the full desktop from iPhone and iPad, with no account and no server, Apache-2.0 licensed.",
+    "tags": [
+      "远程控制",
+      "iPhone",
+      "Mac"
+    ],
+    "tagsEn": [
+      "Remote Control",
+      "iPhone",
+      "Mac"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "须Mac加iOS设备；靠同局域网、USB、直连无线或自有VPN访问，没有厂商云中继",
+    "warningTextEn": "Requires a Mac plus an iOS device; access is via local network, USB, direct wireless or your own VPN, with no vendor cloud relay.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "ios",
+      "mac"
+    ]
   }
 ]

@@ -17871,5 +17871,37 @@
       "cross-platform"
     ],
     "isCollection": false
+  },
+  {
+    "id": "image-tools-humanoit",
+    "name": "Humanoit",
+    "url": "https://humanoit.dev",
+    "githubUrl": "https://github.com/azakhary/humanoit",
+    "category": "image-tools",
+    "subcategory": "3D编辑",
+    "description": "浏览器内开源3D角色编辑器，体型面部雕刻、发丝梳理、服装与动画都能做，本地运行不上传模型，MIT协议开源免费",
+    "descriptionEn": "An open-source in-browser 3D character editor with body and face sculpting, hair grooming, outfits and animation, MIT licensed.",
+    "tags": [
+      "3D角色",
+      "编辑器",
+      "浏览器"
+    ],
+    "tagsEn": [
+      "3D Character",
+      "Editor",
+      "Browser"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "仅桌面Chrome和Edge且必须装Companion本地组件；首次要下载约186MB编辑器文件",
+    "warningTextEn": "Desktop Chrome and Edge only and requires the Companion local component; first install downloads about 186 MB of editor files.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "web",
+      "win",
+      "mac",
+      "linux"
+    ]
   }
 ]

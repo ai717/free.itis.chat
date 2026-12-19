@@ -13008,5 +13008,65 @@
       "cross-platform"
     ],
     "isCollection": false
+  },
+  {
+    "id": "text-tools-offidia",
+    "name": "Offidia",
+    "url": "https://cr545l.github.io/offidia",
+    "githubUrl": "https://github.com/cr545l/offidia",
+    "category": "text-tools",
+    "subcategory": "笔记工具",
+    "description": "单个HTML文件的离线笔记应用，兼具本地文件与数据库视图，无服务器无账号无订阅，数据留在自己手里，MIT协议开源免费",
+    "descriptionEn": "An offline notes app in a single HTML file, combining local files with database views, no server, account or subscription, MIT licensed.",
+    "tags": [
+      "离线笔记",
+      "单文件",
+      "本地优先"
+    ],
+    "tagsEn": [
+      "Offline Notes",
+      "Single File",
+      "Local-First"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "Firefox和Safari本地文件不能回写，走WebDAV可以；AI功能需自备API Key或本地Ollama，不适合多人协作",
+    "warningTextEn": "Local files cannot be written back in Firefox or Safari, though WebDAV can; AI features need your own API key or local Ollama, and it is not built for collaboration.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "web"
+    ]
+  },
+  {
+    "id": "text-tools-arcmd",
+    "name": "ArcMD",
+    "url": "https://arcmd.wl.do",
+    "githubUrl": "https://github.com/Ciao1019/ArcMD",
+    "category": "text-tools",
+    "subcategory": "Markdown编辑器",
+    "description": "纯Go原生本地Markdown编辑器，无Electron无WebView，支持macOS、Windows、Linux和Android，MIT协议开源免费",
+    "descriptionEn": "A native local Markdown editor written in pure Go with no Electron or WebView, supporting macOS, Windows, Linux and Android, MIT licensed.",
+    "tags": [
+      "Markdown",
+      "编辑器",
+      "本地"
+    ],
+    "tagsEn": [
+      "Markdown",
+      "Editor",
+      "Local"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "本地文件型编辑器无账号体系；新项目生态较小，功能面不如成熟笔记软件",
+    "warningTextEn": "A local-file editor with no account system; the project is new with a small ecosystem and fewer features than mature note apps.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
   }
 ]

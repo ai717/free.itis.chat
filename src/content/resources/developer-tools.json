@@ -26573,5 +26573,191 @@
       "mac",
       "linux"
     ]
+  },
+  {
+    "id": "developer-tools-open-compute",
+    "name": "open-compute",
+    "url": "https://open-compute.dev",
+    "githubUrl": "https://github.com/elliothux/open-compute",
+    "category": "developer-tools",
+    "subcategory": "自建平台",
+    "description": "单机自建Cloudflare Workers兼容平台，KV、D1、R2、Durable Objects、Queues、Cron都有，单二进制部署，Apache-2.0免费",
+    "descriptionEn": "A single-machine self-hosted Cloudflare Workers-compatible platform with KV, D1, R2, Durable Objects, Queues and Cron in one binary, Apache-2.0 licensed.",
+    "tags": [
+      "Workers",
+      "自托管",
+      "边缘计算"
+    ],
+    "tagsEn": [
+      "Workers",
+      "Self-Hosted",
+      "Edge Computing"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "只面向单机，不是全球边缘也没有多副本高可用；部分Workers API未支持，部署工具需Node.js 22.18以上",
+    "warningTextEn": "Single machine only, not a global edge and no multi-replica high availability; some Workers APIs are unsupported and the deploy tool needs Node.js 22.18+.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ]
+  },
+  {
+    "id": "developer-tools-just-dashboard",
+    "name": "Just Dashboard",
+    "url": "https://just-dashboard.com/",
+    "githubUrl": "https://github.com/JustDashboard/Just-Dashboard",
+    "category": "developer-tools",
+    "subcategory": "服务器面板",
+    "description": "单台Linux服务器自建控制面板，部署、Docker、数据库、代理TLS、终端、文件、Git、备份一站搞定，AGPL-3.0免费",
+    "descriptionEn": "A self-hosted control panel for a single Linux server covering deploys, Docker, databases, proxy and TLS, terminal, files, Git and backups, AGPL-3.0 licensed.",
+    "tags": [
+      "服务器面板",
+      "自托管",
+      "Docker"
+    ],
+    "tagsEn": [
+      "Server Panel",
+      "Self-Hosted",
+      "Docker"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "还是v0.9版本；需2GB内存加2GB swap或3GB内存、10GB磁盘，root安装；只管单机不是集群",
+    "warningTextEn": "Still v0.9; needs 2 GB RAM plus 2 GB swap or 3 GB RAM, 10 GB disk and root install; manages a single machine, not a cluster.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ]
+  },
+  {
+    "id": "developer-tools-self-host",
+    "name": "self-host",
+    "url": "https://self-host.fyi",
+    "githubUrl": "https://github.com/ajnart/self-host",
+    "category": "developer-tools",
+    "subcategory": "自建目录",
+    "description": "单二进制安装、配置、备份自建Docker应用目录，Jellyfin、Immich、Vaultwarden等都有，含Compose构建器，Apache-2.0免费",
+    "descriptionEn": "A single binary to install, configure and back up a catalog of self-hosted Docker apps like Jellyfin, Immich and Vaultwarden, with a Compose builder, Apache-2.0 licensed.",
+    "tags": [
+      "自托管",
+      "Docker",
+      "应用目录"
+    ],
+    "tagsEn": [
+      "Self-Hosted",
+      "Docker",
+      "App Catalog"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "宿主机须先有Docker和Compose v2，它不负责装Docker；原生Windows不支持须WSL2；是命令行界面不是常驻面板",
+    "warningTextEn": "The host must already have Docker and Compose v2; it does not install Docker, native Windows is unsupported without WSL2, and it is a CLI/TUI, not a resident panel.",
+    "featured": false,
+    "isStarred": false,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker"
+    ]
+  },
+  {
+    "id": "developer-tools-libredesk",
+    "name": "LibreDesk",
+    "url": "https://libredesk.io",
+    "githubUrl": "https://github.com/abhinavxd/libredesk",
+    "category": "developer-tools",
+    "subcategory": "客服系统",
+    "description": "单二进制自建客服台，邮件、在线聊天、WhatsApp进同一个收件箱，Zendesk和Intercom平替，AGPL-3.0免费",
+    "descriptionEn": "A single-binary self-hosted helpdesk bringing email, live chat and WhatsApp into one inbox, a Zendesk and Intercom alternative, AGPL-3.0 licensed.",
+    "tags": [
+      "客服台",
+      "自托管",
+      "工单"
+    ],
+    "tagsEn": [
+      "Helpdesk",
+      "Self-Hosted",
+      "Tickets"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "二进制装法需自备Postgres，Railway部署会代备；WhatsApp走Meta Cloud API；帮助中心是知识库形态",
+    "warningTextEn": "Binary installs need your own Postgres, though Railway provisions it; WhatsApp goes through the Meta Cloud API, and the help center is a knowledge base.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "docker",
+      "web"
+    ]
+  },
+  {
+    "id": "developer-tools-obscura",
+    "name": "Obscura",
+    "url": "https://obscura.sh",
+    "githubUrl": "https://github.com/h4ckf0r0day/obscura",
+    "category": "developer-tools",
+    "subcategory": "无头浏览器",
+    "description": "Rust无头浏览器，CDP兼容Puppeteer和Playwright，专为AI Agent抓取设计，自托管全功能免费，Apache-2.0开源",
+    "descriptionEn": "A Rust headless browser with CDP compatibility for Puppeteer and Playwright, built for AI agent scraping; self-hosting is fully featured and free, Apache-2.0 licensed.",
+    "tags": [
+      "无头浏览器",
+      "抓取",
+      "Rust"
+    ],
+    "tagsEn": [
+      "Headless Browser",
+      "Scraping",
+      "Rust"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "独立引擎，长尾CSS和部分Web API与Chromium有差异；托管版Obscura Cloud还在waitlist",
+    "warningTextEn": "An independent engine, so long-tail CSS and some Web APIs differ from Chromium; the hosted Obscura Cloud is still on a waitlist.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "linux",
+      "mac",
+      "win",
+      "docker"
+    ]
+  },
+  {
+    "id": "developer-tools-motty",
+    "name": "Motty",
+    "url": "https://motty.page",
+    "githubUrl": "https://github.com/t8y2/motty",
+    "category": "developer-tools",
+    "subcategory": "远程连接",
+    "description": "原生窗口集SSH、SFTP、端口转发、VNC、RDP和AI助手于一身，无Electron，Apache-2.0开源免费",
+    "descriptionEn": "A native window combining SSH, SFTP, port forwarding, VNC, RDP and an AI assistant, with no Electron, Apache-2.0 licensed.",
+    "tags": [
+      "SSH",
+      "远程桌面",
+      "终端"
+    ],
+    "tagsEn": [
+      "SSH",
+      "Remote Desktop",
+      "Terminal"
+    ],
+    "safeguardStatus": "warning",
+    "warningText": "AI助手无内置模型和额度，须自备API Key或本地CLI；各平台签名为条件式，Linux包不签名",
+    "warningTextEn": "The AI assistant has no built-in model or quota, bring your own API key or local CLI; signing is conditional per platform and Linux packages are unsigned.",
+    "featured": true,
+    "isStarred": true,
+    "isCollection": false,
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ]
   }
 ]
